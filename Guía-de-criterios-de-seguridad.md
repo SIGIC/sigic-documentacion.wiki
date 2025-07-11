@@ -56,14 +56,14 @@ En particular, se adopta como referencia:
 
 A continuación, se presenta un compendio de secciones que conforman los criterios técnicos de seguridad definidos para el desarrollo del sistema SIGIC. 
 
-* [Diseño seguro](https://gitlab.centrogeo.edu.mx/sigic/documentacion/-/wikis/home/Guia-de-criterios-de-seguridad/Dise%C3%B1o-seguro)  
-* [Control de acceso quebrantado](https://gitlab.centrogeo.edu.mx/sigic/documentacion/-/wikis/home/Guia-de-criterios-de-seguridad/Control-de-acceso-quebrantado)  
-* [Criptografía rota](https://gitlab.centrogeo.edu.mx/sigic/documentacion/-/wikis/home/Guia-de-criterios-de-seguridad/Criptograf%C3%ADa-rota)  
-* [Fallas en la validación de entradas](https://gitlab.centrogeo.edu.mx/sigic/documentacion/-/wikis/home/Guia-de-criterios-de-seguridad/Fallas-en-la-validaci%C3%B3n-de-entradas)  
-* [Fallos de configuración de seguridad](https://gitlab.centrogeo.edu.mx/sigic/documentacion/-/wikis/home/Guia-de-criterios-de-seguridad/Fallos-de-configuraci%C3%B3n-de-seguridad)  
-* [Vulnerabilidades de componentes](https://gitlab.centrogeo.edu.mx/sigic/documentacion/-/wikis/home/Guia-de-criterios-de-seguridad/Vulnerabilidades-de-componentes)  
-* [Fallas de autenticación](https://gitlab.centrogeo.edu.mx/sigic/documentacion/-/wikis/home/Guia-de-criterios-de-seguridad/Fallas-de-autenticaci%C3%B3n)  
-* [Logging y monitoreo insuficientes](https://gitlab.centrogeo.edu.mx/sigic/documentacion/-/wikis/home/Guia-de-criterios-de-seguridad/Logging-y-monitoreo-insuficientes)  
-* [Seguridad en datos geoespaciales](https://gitlab.centrogeo.edu.mx/sigic/documentacion/-/wikis/home/Guia-de-criterios-de-seguridad/Seguridad-en-datos-geoespaciales)  
-* [Seguridad en APIs y servicios web](https://gitlab.centrogeo.edu.mx/sigic/documentacion/-/wikis/home/Guia-de-criterios-de-seguridad/Seguridad-en-APIs-y-servicios-web)  
-* [Seguridad en el ciclo de vida del software](https://gitlab.centrogeo.edu.mx/sigic/documentacion/-/wikis/home/Guia-de-criterios-de-seguridad/Seguridad-en-el-ciclo-de-vida-del-software)  
+* [Diseño seguro]
+* [Control de acceso quebrantado]
+* [Criptografía rota]
+* [Fallas en la validación de entradas]
+* [Fallos de configuración de seguridad] 
+* [Vulnerabilidades de componentes]
+* [Fallas de autenticación] 
+* [Logging y monitoreo insuficientes]
+* [Seguridad en datos geoespaciales]
+* [Seguridad en APIs y servicios web]
+* [Seguridad en el ciclo de vida del software]
