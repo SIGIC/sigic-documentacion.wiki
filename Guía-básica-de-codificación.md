@@ -95,15 +95,15 @@ Los comentarios en el código deben complementar la comprensión del lector, doc
 
 ## Convenciones
 
-**Comentario pertinente**
+1. **Comentario pertinente**
 
-El código bien escrito se explica por sí mismo. Comenta solo para agregar contexto, aclarar decisiones, justificar excepciones o describir comportamientos no evidentes.
+     El código bien escrito se explica por sí mismo. Comenta solo para agregar contexto, aclarar decisiones, justificar excepciones o describir                     comportamientos no evidentes.
 
-**Lenguaje técnico**
+2. **Lenguaje técnico**
 
-Comentarios preferentemente en inglés técnico, o en español técnico consistente, según el acuerdo del equipo. No mezclar idiomas dentro del mismo archivo.
+     Comentarios preferentemente en inglés técnico, o en español técnico consistente, según el acuerdo del equipo. No mezclar idiomas dentro del mismo archivo.
 
-Comentar el "por qué", no el "qué"
+     Comentar el "por qué", no el "qué"
 
 **Ejemplo correcto:**
 
@@ -118,22 +118,22 @@ Comentar el "por qué", no el "qué"
 x = Y
 ```
 
-**Comentarios confiables**
+3. **Comentarios confiables**
 
-Todo comentario debe ser veraz, actual y útil. Si cambia el código, se debe actualizar el comentario.
+     Todo comentario debe ser veraz, actual y útil. Si cambia el código, se debe actualizar el comentario.
 
-**Código limpio**
+4. **Código limpio**
 
-El código viejo, comentado como "por si acaso", debe eliminarse del repositorio.
+     El código viejo, comentado como "por si acaso", debe eliminarse del repositorio.
 
-**Comentarios de documentación técnica (docstrings)**
+5. **Comentarios de documentación técnica (docstrings)**
 
-Toda función pública, clase, o módulo debe incluir un bloque de documentación al inicio. Debe indicar claramente:
+     Toda función pública, clase, o módulo debe incluir un bloque de documentación al inicio. Debe indicar claramente:
 
-* Qué hace.
-* Qué parámetros recibe.
-* Qué devuelve (si aplica).
-* Excepciones o efectos secundarios importantes.
+      * Qué hace.
+      * Qué parámetros recibe.
+      * Qué devuelve (si aplica).
+      * Excepciones o efectos secundarios importantes.
 
 > El formato exacto dependerá del lenguaje, pero la estructura y el contenido serán consistentes durante todas las fases de desarrollo de SIGIC y en caso de requerir ajustes deben aplicarse para una uniformidad.
 
@@ -206,56 +206,54 @@ Esta sección presenta una serie de convenciones sugeridas de formato del códig
 
 > Estas convenciones han sido definidas para ser aplicadas de forma transversal en los distintos lenguajes utilizados dentro del proyecto. Sin embargo, su implementación puede variar en función del lenguaje y del paradigma de programación.
 
----
+
 
 ## Propósito
 
 Mantener un estilo uniforme en todos los archivos y módulos, de modo que el formato del código facilite su lectura, comprensión y mantenimiento a lo largo del desarrollo.
 
----
 
 ## Convenciones
 
-### Indentación
+1. **Indentación**
 
-* Usar espacios, no tabulaciones (tabs).
-* La cantidad de espacios puede variar según el lenguaje, pero debe mantenerse uniforme dentro de cada archivo.
-* Se debe seguir el estilo si es aplicable según la guía de estilos de Google.
+  * Usar espacios, no tabulaciones (tabs).
+  * La cantidad de espacios puede variar según el lenguaje, pero debe mantenerse uniforme dentro de cada archivo.
+  * Se debe seguir el estilo si es aplicable según la guía de estilos de Google.
 
-### Longitud de línea
+2. **Longitud de línea**
 
-* Límite recomendado: 100 caracteres por línea.
-* Límite máximo: 120 caracteres.
-* Si se supera el límite, dividir la línea de forma lógica, sin afectar la legibilidad.
+  * Límite recomendado: 100 caracteres por línea.
+  * Límite máximo: 120 caracteres.
+  * Si se supera el límite, dividir la línea de forma lógica, sin afectar la legibilidad.
 
-### Líneas en blanco
+3. **Líneas en blanco**
 
-* Usar una línea en blanco para separar bloques lógicos.
-* Evitar líneas en blanco múltiples consecutivas.
+   * Usar una línea en blanco para separar bloques lógicos.
+   * Evitar líneas en blanco múltiples consecutivas.
 
-### Llaves y delimitadores
+4. **Llaves y delimitadores**
 
-* Usar delimitadores explícitos cuando el lenguaje lo permita o lo requiera, esto es, llaves, corchetes y paréntesis.
-* La ubicación de los delimitadores debe seguir el estilo definido en la guía oficial del lenguaje.
-* Evitar colocar múltiples instrucciones en una misma línea.
+   * Usar delimitadores explícitos cuando el lenguaje lo permita o lo requiera, esto es, llaves, corchetes y paréntesis.
+   * La ubicación de los delimitadores debe seguir el estilo definido en la guía oficial del lenguaje.
+   * Evitar colocar múltiples instrucciones en una misma línea.
 
-### Espaciado
+5. **Espaciado**
 
-* Incluir espacios:
-  * Después de comas delimitadoras (por ejemplo, en argumentos de funciones).
-  * Alrededor de operadores (`=`, `+`, `-`, etc.) en asignaciones simples.
-* No incluir espacio en definiciones de constantes o argumentos por nombre.
-* Incluir espacio después de palabras clave como `if`, `for`, `while`, `switch`, `catch`, antes del paréntesis.
-* Evitar espacios innecesarios dentro de llamadas a funciones, paréntesis o estructuras de control.
+   * Incluir espacios:
+     * Después de comas delimitadoras (por ejemplo, en argumentos de funciones).
+     * Alrededor de operadores (`=`, `+`, `-`, etc.) en asignaciones simples.
+   * No incluir espacio en definiciones de constantes o argumentos por nombre.
+   * Incluir espacio después de palabras clave como `if`, `for`, `while`, `switch`, `catch`, antes del paréntesis.
+   * Evitar espacios innecesarios dentro de llamadas a funciones, paréntesis o estructuras de control.
 
-### Comentarios
+6. **Comentarios**
 
-* Alinear los comentarios con la indentación del bloque que documentan.
-* Colocar comentarios breves encima del bloque de código, no al final de la línea.
-* Comentarios extensos deben presentarse como bloques estructurados.
-* Cada función o clase debe tener comentarios en formato docstring.
+   * Alinear los comentarios con la indentación del bloque que documentan.
+   * Colocar comentarios breves encima del bloque de código, no al final de la línea.
+   * Comentarios extensos deben presentarse como bloques estructurados.
+   * Cada función o clase debe tener comentarios en formato docstring.
 
----
 
 ## Estructura
 
@@ -268,7 +266,6 @@ Cuando sea compatible con el lenguaje, se recomienda el siguiente orden en los a
 5. Código ejecutable (si aplica)
 6. Exportaciones o exposición del módulo (si aplica)
 
----
 
 ## Errores comunes
 
@@ -280,7 +277,6 @@ Cuando sea compatible con el lenguaje, se recomienda el siguiente orden en los a
 | Comentarios al final de línea | Afectan la legibilidad. |
 | Espacio inconsistente | Rompe la uniformidad visual. |
 
----
 
 ## Ejemplos
 
@@ -311,7 +307,6 @@ console.log(other_result);
 export { getProduct };
 ```
 
----
 
 ## Aplicación conforme al lenguaje
 
@@ -321,3 +316,138 @@ Las guías de estilo establecidas en la sección  **[Guías oficiales de estilo]
 > En caso de conflicto entre una convención sugerida y una convención oficial del lenguaje, prevalecerá lo definido por la guía de estilo.
 
 </div>
+
+# Estructura del código fuente
+
+<div align="justify">
+Esta sección presenta las convenciones sugeridas para la organización interna del código fuente en el proyecto SIGIC.
+
+> Estas convenciones deben utilizarse siempre que sean compatibles con el contexto técnico, y alinearse con las guías de estilo oficiales del lenguaje correspondiente.
+
+## Propósito
+
+Establecer un modelo de estructura claro, predecible y escalable, sin imponer una única forma, permitiendo adaptaciones según el lenguaje de programación, el paradigma o la naturaleza del módulo.
+
+## Convenciones
+
+1. **Responsabilidad por archivo**
+
+    Cada archivo dentro del proyecto debe cumplir una única función clara y estar estructurado de forma coherente. Esto permite mejorar la legibilidad, el mantenimiento y la escalabilidad del código.
+
+   * Un archivo puede contener una clase, un componente, un conjunto de funciones relacionadas o una configuración específica, **pero no todo a la vez**.
+   * Todos los archivos deben seguir una **estructura lógica ordenada**.
+   * Debe mantenerse el **mismo orden y división** para todos los módulos similares del proyecto.
+   * El orden debe ser **coherente entre archivos similares**, y reflejar la intención del módulo.
+
+2. **Encabezados informativos**
+
+    Cada archivo debe incluir un encabezado que indique:
+
+    * Qué hace el archivo
+    * Quién lo escribió
+    * Fecha de creación/modificación (opcional si hay control de versiones)
+
+> **Importante:** Cuando se utilice un framework con estructura predefinida, se deberá seguir la guía oficial del propio framework como referencia prioritaria para organizar el código.
+
+
+## Estructura de un archivo
+
+Se recomienda seguir el siguiente orden estructural dentro de cada archivo, ajustándose a la sintaxis y guías del lenguaje correspondiente:
+
+1. Comentario de encabezado (propósito, autor, etc.)
+2. Importaciones o dependencias externas
+3. Constantes globales (si aplica)
+4. Declaraciones de tipos, interfaces o estructuras (si aplica)
+5. Funciones auxiliares (helpers)
+6. Declaración de clase principal o función principal
+7. Código de ejecución (si aplica)
+8. Exportación / exposición de elementos (si aplica)
+
+**Organización a nivel proyecto**
+
+Además de la estructura dentro de cada archivo, se recomienda mantener una estructura de carpetas clara y modular en todo el repositorio.
+
+```
+sigic/
+│
+├── components/          → Interfaces, elementos visuales (si aplica)
+├── services/            → Funciones de negocio o lógica de procesos
+├── utils/               → Funciones auxiliares, validadores, parsers
+├── models/              → Entidades, estructuras o tipos de datos
+├── api/                 → Endpoints, integraciones externas
+├── config/              → Configuración general, constantes, rutas
+├── tests/               → Archivos de pruebas
+└── docs/                → Documentación técnica
+```
+> **Importante:** En caso de que se implemente un framework que incluya una estructura recomendada de carpetas y archivos, se deberá **priorizar lo establecido en su guía oficial**.  
+>  
+
+> Dicha estructura podrá adoptarse total o parcialmente, siempre que **preserve los principios de claridad, modularidad y responsabilidad única** definidos en el presente estándar.
+
+Cada carpeta debe seguir el mismo principio: una sola responsabilidad y archivos bien estructurados dentro.
+
+## Errores comunes
+
+| Situación | Por qué se debe evitar |
+|-----------|------------------------|
+| Archivos con múltiples clases sin relación | Genera confusión sobre la función del archivo |
+| Código de lógica mezclado con presentación | Dificulta el mantenimiento y la realización de pruebas |
+| Código no modular o repetido | Aumenta la probabilidad de errores y complica el desarrollo |
+| Código de prueba dentro de módulos productivos | Puede afectar la calidad y seguridad al desplegar el sistema |
+
+## Ejemplos
+
+**Ejemplo de estructura comentada (pseudo-código)**
+
+```javascript
+// saludoUsuario.js
+// Imprime un saludo personalizado en consola.
+// Autor: Equipo de desarrollo
+// Fecha: 2025-05-02
+
+// 2. Importaciones
+import readline from 'readline';
+
+// 3. Constantes globales
+const GREETING_BASE = 'Hello';
+
+// 4. Tipos / estructuras (No aplica)
+
+// 5. Función auxiliar
+function generateGreeting(name) {
+  return `${GREETING_BASE}, ${name}!`;
+}
+
+// 6. Función principal
+function greetUser(name) {
+  console.log(generateGreeting(name));
+}
+
+// 7. Código de ejecución
+const rl = readline.createInterface({
+  input: process.stdin,
+  output: process.stdout
+});
+
+rl.question('¿Cuál es tu nombre? ', (name) => {
+  greetUser(name);
+  rl.close();
+});
+
+// 8. Exportación (si aplica)
+export { greetUser };
+```
+
+## Aplicación conforme al lenguaje
+
+Estas convenciones se ofrecen como modelo estructural base y pueden ajustarse conforme a:
+
+* El lenguaje de programación que se implemente
+* El estilo arquitectónico del módulo (por ejemplo, funcional y orientado a objetos)
+* La guía base  de estilo del lenguaje que se proporciona en la sección  **[Guías oficiales de estilo](http://gitlab.geoint.mx/aaguirre99/gsuit-centrogeo/wikis/Gu%C3%ADas-oficiales-de-estilo)**.
+
+> En todos los casos, debe mantenerse el orden lógico, la claridad estructural y el principio de responsabilidad única.
+> **Nota:** En caso de que se adopte un framework que defina una estructura propia de archivos y componentes, se deberá **dar prioridad a su guía oficial**, siempre que dicha estructura **mantenga la coherencia con los principios generales** establecidos en este estándar.
+
+</div>
+
