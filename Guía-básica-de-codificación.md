@@ -1,4 +1,7 @@
 ## Objetivo
+
+<div align="justify">
+
 Establecer un conjunto de lineamientos que permitan unificar criterios en la escritura y estructuración del código, con el propósito de minimizar errores e inconsistencias, y de facilitar su comprensión, mantenimiento y continuidad técnica a lo largo del ciclo de vida del proyecto.
 
 
@@ -24,7 +27,8 @@ Por ello, se plantea un estándar básico de codificación transversal, orientad
 | **Docstring** | Comentario estructurado que documenta clases, funciones o módulos. |
 | **Modularidad** | División del código en componentes independientes y reutilizables. |
 
----
+</div>
+
 # Buenas prácticas de codificación
 
 <div align="justify">
@@ -84,13 +88,10 @@ Esta sección presenta una serie de convenciones sugeridas sobre el uso de comen
 > :warning: **IMPORTANTE**\
 > Estas convenciones deben aplicarse siempre que sean compatibles con el lenguaje utilizado, y deben alinearse con lo establecido en la guía de estilo oficial del lenguaje y el equipo, la cual tiene carácter obligatorio dentro del proyecto.
 
----
+
 
 ## Propósito
-
 Los comentarios en el código deben complementar la comprensión del lector, documentando únicamente lo necesario, evitando redundancias o malas prácticas.
-
----
 
 ## Convenciones
 
@@ -102,7 +103,7 @@ El código bien escrito se explica por sí mismo. Comenta solo para agregar cont
 
 Comentarios preferentemente en inglés técnico, o en español técnico consistente, según el acuerdo del equipo. No mezclar idiomas dentro del mismo archivo.
 
-### Comentar el "por qué", no el "qué"
+Comentar el "por qué", no el "qué"
 
 **Ejemplo correcto:**
 
@@ -136,7 +137,6 @@ Toda función pública, clase, o módulo debe incluir un bloque de documentació
 
 > El formato exacto dependerá del lenguaje, pero la estructura y el contenido serán consistentes durante todas las fases de desarrollo de SIGIC y en caso de requerir ajustes deben aplicarse para una uniformidad.
 
----
 
 ## Errores comunes
 
@@ -146,11 +146,11 @@ Toda función pública, clase, o módulo debe incluir un bloque de documentació
 | `// Código de respaldo ↓↓↓↓` | El código comentado debe eliminarse del repositorio para evitar confusión. |
 | Bug sin rastreo asociado | Todo comentario relacionado con errores debe incluir referencia a un ticket, TODO, FIXME o mecanismo de seguimiento. |
 
----
+
 
 ## Ejemplos
 
-### Tipos de comentarios permitidos
+Tipos de comentarios permitidos
 
 | Tipo | Descripción |
 |------|-------------|
@@ -159,7 +159,7 @@ Toda función pública, clase, o módulo debe incluir un bloque de documentació
 | Comentarios de encabezado | Describen el propósito de un archivo, clase o función pública. |
 | Comentarios TODO / FIXME | Marcadores útiles para mejoras o problemas conocidos. |
 
-### Ejemplos correctos
+Ejemplos correctos
 
 **JavaScript**
 
@@ -190,7 +190,6 @@ function groupByUserCategory() { ... }
 public File exportUserReport(String userId) { ... }
 ```
 
----
 
 ## Aplicación conforme al lenguaje
 
