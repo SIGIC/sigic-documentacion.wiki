@@ -41,10 +41,10 @@ Establecer un conjunto de lineamientos que unifiquen criterios en la escritura y
 <p style="text-align: justify;">Dentro del presente compendio documental encontrarás:</p>
 
 <ul>
-  <li>📄 [Guía básica de codificación ](https://gitlab.centrogeo.edu.mx/sigic/documentacion/-/wikis/home/Gu%C3%ADa-b%C3%A1sica-de-codificaci%C3%B3n)
-<li>📄[ Guía de criterios de seguridad](https://gitlab.centrogeo.edu.mx/sigic/documentacion/-/wikis/home/Guia-de-criterios-de-seguridad)
-<li>📄 [Seguridad de la información](https://gitlab.centrogeo.edu.mx/sigic/documentacion/-/wikis/home/%7BSeguridad%7D)
-<li>📄 [Entorno](https://gitlab.centrogeo.edu.mx/sigic/documentacion/-/wikis/home/Entorno)
+  <li>📄 [Guía básica de codificación](https://github.com/SIGIC/sigic-documentacion/wiki/Gu%C3%ADa-b%C3%A1sica-de-codificaci%C3%B3n)
+<li>📄[Guía de criterios de seguridad](https://github.com/SIGIC/sigic-documentacion/wiki/Gu%C3%ADa-de-criterios-de-seguridad)
+<li>📄 [Seguridad de la información] (https://github.com/SIGIC/sigic-documentacion/wiki/Seguridad-de-la-informaci%C3%B3n)
+<li>📄 [Entorno](https://github.com/SIGIC/sigic-documentacion/wiki/Entorno)
 
 
 </ul>
