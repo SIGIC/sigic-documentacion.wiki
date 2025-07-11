@@ -271,7 +271,7 @@ Esto permitirá hasta 200 conexiones simultáneas en PostgreSQL.
 
 ---
 
-## Guía para levantar GeoNode SIGIC localmente
+# Guía para levantar GeoNode SIGIC localmente
   
 Para levantar GeoNode de manera local en tu máquina virtual, puedes consultar la siguiente guía:
 
