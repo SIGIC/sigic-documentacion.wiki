@@ -99,7 +99,7 @@ Los comentarios en el código deben complementar la comprensión del lector, doc
 
 El código bien escrito se explica por sí mismo. Comenta solo para agregar contexto, aclarar decisiones, justificar excepciones o describir comportamientos no evidentes.
 
-### Lenguaje técnico
+**Lenguaje técnico**
 
 Comentarios preferentemente en inglés técnico, o en español técnico consistente, según el acuerdo del equipo. No mezclar idiomas dentro del mismo archivo.
 
@@ -118,15 +118,15 @@ Comentar el "por qué", no el "qué"
 x = Y
 ```
 
-### Comentarios confiables
+**Comentarios confiables**
 
 Todo comentario debe ser veraz, actual y útil. Si cambia el código, se debe actualizar el comentario.
 
-### Código limpio
+**Código limpio**
 
 El código viejo, comentado como "por si acaso", debe eliminarse del repositorio.
 
-## Comentarios de documentación técnica (docstrings)
+**Comentarios de documentación técnica (docstrings)**
 
 Toda función pública, clase, o módulo debe incluir un bloque de documentación al inicio. Debe indicar claramente:
 
