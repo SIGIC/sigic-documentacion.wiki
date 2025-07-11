@@ -27,9 +27,23 @@ Por ello, se plantea un estándar básico de codificación transversal, orientad
 | **Docstring** | Comentario estructurado que documenta clases, funciones o módulos. |
 | **Modularidad** | División del código en componentes independientes y reutilizables. |
 
+A continuación, se presenta un compendio de documentos con los estándares básicos de codificación, diseñados para establecer prácticas consistentes y facilitar la colaboración entre desarrolladores. Estos lineamientos fundamentales garantizan la legibilidad, mantenibilidad y escalabilidad del código 
+
+* [Guías oficiales de estilo](#Guías-oficiales-de-estilo)
+* [Estilo de codificación](#Estilo-de-codificación)
+* [Nombres](#Nombres)
+* [Comentarios en el código](#Comentarios-en-el-código)
+* [Estructura del código fuente](#Estructura-del-código-fuente)
+* [Buenas prácticas de codificación](#Buenas-prácticas-de-codificación)
+* [Uso de Linters](#Uso-de-Linters)
+> :warning: **IMPORTANTE**
+>
+> Estos estándares no solo promueven prácticas óptimas que previenen errores comunes, sino que también establecen un lenguaje común entre desarrolladores, acelerando la incorporación de nuevos miembros al equipo y asegurando la continuidad del proyecto a largo plazo. En entornos profesionales, seguir estos estándares refleja madurez técnica y compromiso con la calidad, elementos que distinguen a las organizaciones de desarrollo más eficientes y respetadas en la industria.</div>
+
+
 </div>
 
-# Guías De Estilo
+# Guías oficiales de estilo
 <div align="justify">
 Las siguientes guías de estilo se usarán como referencia principal para la aplicación de las convenciones definidas en este estándar. La implementación de cualquier formato específico debe estar alineada con la guía correspondiente al lenguaje en uso. En caso de ser necesario, esta lista será actualizada.
 
