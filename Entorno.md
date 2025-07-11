@@ -197,7 +197,7 @@ Accede al sitio en: [http://localhost/](http://localhost/)
 
 ## Ejecutar la instancia en un sitio público
 
-### Arrancar la imagen
+**Arrancar la imagen**
 
 ```bash
 docker-compose up --build -d
@@ -294,14 +294,14 @@ Asegúrate de tener instalado en tu máquina virtual :
 
 ## ESCENARIO A: Instalación inicial
 
-#### 1. Clonar el repositorio oficial
+**1. Clonar el repositorio oficial**
 
 ```bash 
 git clone https://gitlab.centrogeo.edu.mx/sigic/geonode-compose.git
 cd geonode-compose
 
 ```
-#### 2. Crear y editar el archivo .env
+**2. Crear y editar el archivo .env**
 
 ```
 python3 create-envfile.py —env_type=dev —hostname=ip/host/dominio
@@ -344,7 +344,7 @@ GITLAB_IP=10.2.7.26
 >`GITLAB_USER` y `GITLAB_USERPAT` son necesarias para autenticarte correctamente y permitir el acceso a los repositorios privados en GitLab. En caso de no contar con un token de acceso personal (Personal Access Token) de GitLab,consulta el [Anexo A](https://gitlab.centrogeo.edu.mx/sigic/documentacion/-/wikis/home/Entorno/Sigic_Geonode/Gu%C3%ADa-para-levantar-GeoNode-SIGIC-localmente/ANEXO-A.-).
 
 
-####  3. Da permisos a scripts
+**3. Da permisos a scripts**
 
 Utilice el siguiente comando en la terminal:
 ```
@@ -353,7 +353,7 @@ chmod +x fix_network.sh
 
 Este comando modifica los permisos del archivo, otorgándole al usuario actual la capacidad de ejecutarlo. Sin este paso, intentar ejecutar el script podría resultar en un error de `“permiso denegado”`.
 
-#### 4. Crear la red Docker externa
+**4. Crear la red Docker externa**
 Debido a características particulares de la infraestructura de red disponible es necesario crear manualmente una red Docker externa con ciertas modificaciones.
 
 > ⚠️ En condiciones normales no se requeriría este paso, pero en este entorno es obligatorio para que los contenedores se comuniquen correctamente entre sí.
@@ -365,7 +365,7 @@ sudo sh fix_network.sh
 ```
 Este comando crea la red llamada sigic-network con los parámetros específicos necesarios (driver bridge, MTU reducido), los cuales evitan problemas de conectividad entre contenedores y con servicios externos como GeoServer o PostgreSQL.
 
-#### 5. Construye los servicios
+**5. Construye los servicios**
 
 Para este paso, se utiliza el script incluido en el repositorio que automatiza tanto la construcción como el levantamiento de los servicios necesarios para GeoNode:
 
@@ -379,7 +379,7 @@ sudo sh docker-build.sh
 En este caso, simplemente espere unos minutos y vuelva a ejecutar el comando
 
 
-####  6. Accede a GeoNode
+**6. Accede a GeoNode**
 
 Abre tu navegador e ingresa:
 
@@ -397,18 +397,18 @@ Busca la IP de la interfaz `eth0`.
 
 __________________________________________________________________
 
-### ESCENARIO B: Actualizacion
+## ESCENARIO B: Actualizacion
 
 Sigue estos pasos para *actualizar el código y reconstruir solo si es necesario*.
 
 
-#### Paso 1: Ir al directorio del proyecto
+**Paso 1: Ir al directorio del proyecto**
 
 ```
 cd ~/geonode-compose
 ```
 
-#### Paso 2: Verifica si tienes cambios locales (opcional)
+**Paso 2: Verifica si tienes cambios locales (opcional)**
 
 ```
 git status
@@ -420,7 +420,7 @@ git status
 git stash
 ```
 
-#### Paso 3: Hacer git pull para obtener la actualizacion del repositorio
+**Paso 3: Hacer git pull para obtener la actualizacion del repositorio**
 
 ```
 git pull
@@ -429,7 +429,7 @@ Este paso es *obligatorio antes de reconstruir*.
 El proyecto se actualiza con frecuencia, y si no haces pull, pueden fallar dependencias.
 
 
-#### Paso 4: Ejecutar el script de red por seguridad
+**Paso 4: Ejecutar el script de red por seguridad**
 
 ```
 sudo sh fix_network.sh
@@ -438,7 +438,7 @@ sudo sh fix_network.sh
 > Asegúrate de que la red sigic-network siga existiendo y esté configurada correctamente.
 
 
-#### Paso 5: Reconstruir los servicios (si hay cambios)
+**Paso 5: Reconstruir los servicios (si hay cambios)**
 
 Para este paso, se utiliza el script incluido en el repositorio que automatiza tanto la construcción como el levantamiento de los servicios necesarios para GeoNode:
 
@@ -451,9 +451,9 @@ Este comando se debe ejecutar tanto al instalar por primera vez como al actualiz
 
 > Asegúrate de haber ejecutado previamente sh fix_network.sh y de tener el archivo .env correctamente configurado.
 
-### Resumen de comandos
+**Resumen de comandos**
 
-#### Primer uso
+**Primer uso**
 
 ```
 git clone https://gitlab.centrogeo.edu.mx/sigic/geonode-compose.git
@@ -464,7 +464,7 @@ sudo sh fix_network.sh
 sudo sh docker-build.sh
 ```
 
-#### Actualización
+**Actualización**
 
 ```
 cd geonode-compose
@@ -484,13 +484,13 @@ docker ps
 Verifica si los contenedores están corriendo correctamente.
 
 
-### Logs de servicios
+**Logs de servicios**
 
 ```
 docker compose logs -f
 ```
 
-### Verifica conectividad a GitLab
+**Verifica conectividad a GitLab**
 
 Antes de levantar los contenedores, asegúrate de que tu máquina puede acceder al GitLab que contiene los repos privados (por ejemplo: `gitlab.centrogeo.edu.mx`).
 
@@ -502,7 +502,7 @@ ping gitlab.centrogeo.edu.mx
 * Si dice `Name or service not known` o `Destination Host Unreachable`, hay un problema de DNS o red.
 
 
-### Verifica con `curl`
+**Verifica con `curl`**
 
 ```
 curl -I https://gitlab.centrogeo.edu.mx
@@ -511,7 +511,7 @@ curl -I https://gitlab.centrogeo.edu.mx
 Deberías ver una respuesta `HTTP/2 200` o algo similar.
 
 
-### Verifica interfaces de red con `ip link`
+**Verifica interfaces de red con `ip link`**
 
 Esto te permite confirmar que las interfaces como `docker0` o `br-...` están activas (`UP`), especialmente si tuviste problemas de conexión entre contenedores.
 
