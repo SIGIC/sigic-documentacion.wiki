@@ -95,7 +95,7 @@ Los comentarios en el código deben complementar la comprensión del lector, doc
 
 ## Convenciones
 
-### Comentario pertinente
+**Comentario pertinente**
 
 El código bien escrito se explica por sí mismo. Comenta solo para agregar contexto, aclarar decisiones, justificar excepciones o describir comportamientos no evidentes.
 
