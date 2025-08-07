@@ -139,7 +139,7 @@ Proyecto plantilla de GeoNode. Genera un proyecto Django con soporte para GeoNod
 
 ```bash
 python3.10 -m venv ~/.venvs/project_name
-source ~/.venvs/sigic_geonode/bin/activate
+source ~/.venvs/sigic-geonode-wrapper/bin/activate
 
 pip install Django==4.2.9
 
@@ -229,7 +229,7 @@ docker system prune -a
 **Ejecutar un respaldo**
 
 ```bash
-SOURCE_URL=$SOURCE_URL TARGET_URL=$TARGET_URL ./sigic_geonode/br/backup.sh $BKP_FOLDER_NAME
+SOURCE_URL=$SOURCE_URL TARGET_URL=$TARGET_URL ./sigic-geonode-wrapper/br/backup.sh $BKP_FOLDER_NAME
 ```
 
 - `BKP_FOLDER_NAME`: Valor por defecto = `backup_restore`. Carpeta compartida ubicada en root.
@@ -239,13 +239,13 @@ SOURCE_URL=$SOURCE_URL TARGET_URL=$TARGET_URL ./sigic_geonode/br/backup.sh $BKP_
 Ejemplo:
 
 ```bash
-docker exec -it django4sigic_geonode sh -c 'SOURCE_URL=$SOURCE_URL TARGET_URL=$TARGET_URL ./sigic_geonode/br/backup.sh $BKP_FOLDER_NAME'
+docker exec -it django4sigic_geonode sh -c 'SOURCE_URL=$SOURCE_URL TARGET_URL=$TARGET_URL ./sigic-geonode-wrapper/br/backup.sh $BKP_FOLDER_NAME'
 ```
 
 **Ejecutar una restauración**
 
 ```bash
-SOURCE_URL=$SOURCE_URL TARGET_URL=$TARGET_URL ./sigic_geonode/br/restore.sh $BKP_FOLDER_NAME
+SOURCE_URL=$SOURCE_URL TARGET_URL=$TARGET_URL ./sigic-geonode-wrapper/br/restore.sh $BKP_FOLDER_NAME
 ```
 
 - `BKP_FOLDER_NAME`: Valor por defecto = `backup_restore`.
@@ -254,7 +254,7 @@ SOURCE_URL=$SOURCE_URL TARGET_URL=$TARGET_URL ./sigic_geonode/br/restore.sh $BKP
 Ejemplo:
 
 ```bash
-docker exec -it django4sigic_geonode sh -c 'SOURCE_URL=$SOURCE_URL TARGET_URL=$TARGET_URL ./sigic_geonode/br/restore.sh $BKP_FOLDER_NAME'
+docker exec -it django4sigic-geonode-wrapper sh -c 'SOURCE_URL=$SOURCE_URL TARGET_URL=$TARGET_URL ./sigic-geonode-wrapper/br/restore.sh $BKP_FOLDER_NAME'
 ```
 
 ## Consejos: configuración de requirements.txt
