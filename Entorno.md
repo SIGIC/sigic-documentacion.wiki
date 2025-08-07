@@ -275,9 +275,7 @@ Esto permitirá hasta 200 conexiones simultáneas en PostgreSQL.
   
 Para levantar GeoNode de manera local en tu máquina virtual, puedes consultar la siguiente guía:
 
-- [Guía para levantar GeoNode SIGIC localmente](https://gitlab.centrogeo.edu.mx/sigic/documentacion/-/wikis/home/Entorno/Sigic_Geonode/Gu%C3%ADa-para-levantar-GeoNode-SIGIC-localmente)
-
-En esta guía encontrarás cómo clonar el repositorio oficial ([Geonode Compose](https://gitlab.centrogeo.edu.mx/sigic/geonode-compose)), configurar correctamente el entorno, ejecutar los scripts necesarios y levantar todos los servicios con Docker. También se incluyen instrucciones para actualizar el proyecto y resolver posibles problemas durante el despliegue local.
+En esta guía encontrarás cómo clonar el repositorio oficial ([Geonode Compose] (https://github.com/CentroGeo/sigic-geonode-wrapper.git), configurar correctamente el entorno, ejecutar los scripts necesarios y levantar todos los servicios con Docker. También se incluyen instrucciones para actualizar el proyecto y resolver posibles problemas durante el despliegue local.
 
 </div>
 
@@ -297,8 +295,7 @@ Asegúrate de tener instalado en tu máquina virtual :
 **1. Clonar el repositorio oficial**
 
 ```bash 
-git clone https://gitlab.centrogeo.edu.mx/sigic/geonode-compose.git
-cd geonode-compose
+git clone https://github.com/CentroGeo/sigic-geonode-wrapper.gitcd geonode-compose
 
 ```
 **2. Crear y editar el archivo .env**
@@ -405,7 +402,7 @@ Sigue estos pasos para *actualizar el código y reconstruir solo si es necesario
 **Paso 1: Ir al directorio del proyecto**
 
 ```
-cd ~/geonode-compose
+cd [~/sigic-geonode-wrapper]
 ```
 
 **Paso 2: Verifica si tienes cambios locales (opcional)**
@@ -456,8 +453,8 @@ Este comando se debe ejecutar tanto al instalar por primera vez como al actualiz
 **Primer uso**
 
 ```
-git clone https://gitlab.centrogeo.edu.mx/sigic/geonode-compose.git
-cd geonode-compose
+git clone https://github.com/CentroGeo/sigic-geonode-wrapper.git
+cd sigic-geonode-wrapper
 cp .env.sample .env
 nano .env  # corrige valores
 sudo sh fix_network.sh
@@ -467,7 +464,7 @@ sudo sh docker-build.sh
 **Actualización**
 
 ```
-cd geonode-compose
+cd sigic-geonode-wrapper
 git stash  # opcional si tienes cambios
 git pull
 sudo sh fix_network.sh
@@ -490,75 +487,6 @@ Verifica si los contenedores están corriendo correctamente.
 docker compose logs -f
 ```
 
-**Verifica conectividad a GitLab**
-
-Antes de levantar los contenedores, asegúrate de que tu máquina puede acceder al GitLab que contiene los repos privados (por ejemplo: `gitlab.centrogeo.edu.mx`).
-
-```
-ping gitlab.centrogeo.edu.mx
-```
-
-* Si responde, tienes conectividad básica.
-* Si dice `Name or service not known` o `Destination Host Unreachable`, hay un problema de DNS o red.
-
-
-**Verifica con `curl`**
-
-```
-curl -I https://gitlab.centrogeo.edu.mx
-```
-
-Deberías ver una respuesta `HTTP/2 200` o algo similar.
-
-
-**Verifica interfaces de red con `ip link`**
-
-Esto te permite confirmar que las interfaces como `docker0` o `br-...` están activas (`UP`), especialmente si tuviste problemas de conexión entre contenedores.
-
-```
-ip link
-```
-
-Verás algo así:
-
-```
-2: eth0: <BROADCAST,MULTICAST,UP,LOWER_UP> ...
-3: docker0: <NO-CARRIER,BROADCAST,MULTICAST,DOWN> ...
-4: br-xxxxxx: <BROADCAST,MULTICAST,UP,LOWER_UP> ...
-```
-
-
-*  Las interfaces que usas deben aparecer como `UP`.
-*  Si están `DOWN`, reinicia Docker:
-
-```
-sudo systemctl restart docker
-```
-
-Y/o recrea la red personalizada:
-
-```bash
-docker network rm sigic-network
-docker network create \
-  --driver=bridge \
-  --opt com.docker.network.driver.mtu=1360 \
-  sigic-network
-```
- 
-# ANEXO A.
-
-## Crear token personal en GitLab
-
-1. Ve a **GitLab > Preferences > Access Tokens**.
-
-2. Crea un token nuevo con los permisos:
-
-   * `read_user`
-   * `read_repository`
-   * `write_repository`
-   * `read_api`
-   * `read_registry`
-   * `read_virtual_registry`
 
 3. Copia el token de acceso personal (PAT) recién generado y guárdalo en un lugar seguro, ya que no volverá a ser visible. Posteriormente, podrás pegarlo en el archivo `.env` como valor de la variable `GITLAB_USERPAT`.
 </div>
