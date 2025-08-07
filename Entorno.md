@@ -295,8 +295,8 @@ Asegúrate de tener instalado en tu máquina virtual :
 **1. Clonar el repositorio oficial**
 
 ```bash 
-git clone https://github.com/CentroGeo/sigic-geonode-wrapper.gitcd geonode-compose
-
+git clone https://github.com/CentroGeo/sigic-geonode-wrapper.git
+cd sigic-geonode-wrapper
 ```
 **2. Crear y editar el archivo .env**
 
@@ -315,31 +315,6 @@ Define el tipo de entorno SSL:
 
 `--hostname:`
 La URL donde se servirá GeoNode. Por defecto es localhost.
-
-```
-nano .env
-```
-En el archivo `.env`, configura las variables para que tengan las siguientes caracteristicas:
-
-```
-SOCIALACCOUNT_OIDC_PROVIDER_ENABLED=True
-SOCIALACCOUNT_ADAPTER=sigic_geonode.adapters.account_adapters.SigicOpenIDConnectAdapter
-SOCIALACCOUNT_PROVIDER_NAME=SIGICSSO
-
-SOCIALACCOUNT_OIDC_ACCESS_TOKEN_URL=https://iam.dev.geoint.mx/realms/sigic/protocol/openid-connect/token
-SOCIALACCOUNT_OIDC_AUTHORIZE_URL=https://iam.dev.geoint.mx/realms/sigic/protocol/openid-connect/auth
-SOCIALACCOUNT_OIDC_ID_TOKEN_ISSUER=https://iam.dev.geoint.mx/realms/sigic
-SOCIALACCOUNT_OIDC_PROFILE_URL=https://iam.dev.geoint.mx/realms/sigic/protocol/openid-connect/userinfo
-
-GITLAB_USER=tu_usuario_gitlab
-GITLAB_USERPAT=tu_token_personal
-GITLAB_IP=10.2.7.26
-
-```
->`SOCIALACCOUNT_OIDC_PROVIDER_ENABLED` debe configurarse en `true` o `false` dependiendo de si se quiere habilitar la autenticación con OIDC (mediante Keycloak). Si no se va utilizar OIDC, puedes establecerla en `false`.
-
->`GITLAB_USER` y `GITLAB_USERPAT` son necesarias para autenticarte correctamente y permitir el acceso a los repositorios privados en GitLab. En caso de no contar con un token de acceso personal (Personal Access Token) de GitLab,consulta el [Anexo A](https://gitlab.centrogeo.edu.mx/sigic/documentacion/-/wikis/home/Entorno/Sigic_Geonode/Gu%C3%ADa-para-levantar-GeoNode-SIGIC-localmente/ANEXO-A.-).
-
 
 **3. Da permisos a scripts**
 
