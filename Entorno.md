@@ -34,18 +34,9 @@ sudo apt install -y apt-transport-https ca-certificates curl gnupg lsb-release s
 
 ## 2. Hardening básico del sistema
 
-**2.1 Crear un nuevo usuario sin privilegios de root**
-
-Descripción: Por razones de seguridad, se recomienda no trabajar directamente con el usuario root. En esta guía se menciona el usuario “deployer”, pero por seguridad es conveniente adoptar un usuario distinto, debido a la naturaleza de esta guía este no debe ser el usuario que se use, y debe ser determinado por el administrador.
-
-Comandos:
-```bash
-sudo adduser deployer
-sudo usermod -aG sudo deployer
-```
-
-**2.2 Configurar el firewall con UFW**
-Descripción: Se habilitará el firewall UFW y se abrirá únicamente el puerto necesario para SSH. Nota: es necesario usar la directiva allow para exponer los protocolos necesarios en cada caso, por ejemplo HTTP, HTTPs, etc. En esta guía se indica como ejemplo únicamente el protocolo SSH pero es necesario adecuar cada caso de acuerdo a su aplicación y necesidad.
+**2.1 Configurar el firewall con UFW**
+*Opcional* – Este paso solo es necesario si el servidor está expuesto directamente a internet. En ese caso, se recomienda habilitar el firewall UFW y abrir únicamente los puertos requeridos para la operación del sistema (por ejemplo, SSH, HTTP y/o HTTPS).
+La configuración mostrada a continuación es únicamente de referencia; debe ajustarse según las necesidades y políticas de seguridad de cada entorno.
 
 Comandos:
 ```bash
@@ -124,56 +115,12 @@ Proyecto plantilla de GeoNode. Genera un proyecto Django con soporte para GeoNod
 
 ## Tabla de Contenidos
 
-- [Inicio rápido con Docker](#inicio-rápido-con-docker)
 - [Iniciar tu servidor usando Docker](#iniciar-tu-servidor-usando-docker)
 - [Ejecutar la instancia en un sitio público](#ejecutar-la-instancia-en-un-sitio-público)
 - [Detener las imágenes Docker](#detener-las-imágenes-docker)
 - [Respaldo y restauración desde imágenes Docker](#respaldo-y-restauración-desde-imágenes-docker)
 - [Consejos: configuración de requirements.txt](#consejos-configuración-de-requirementstxt)
 - [Guía para levantar GeoNode SIGIC localmente](#guía-para-levantar-geonode-sigic-localmente)
-
-
-
-
-## Inicio rápido con Docker
-
-```bash
-python3.10 -m venv ~/.venvs/project_name
-source ~/.venvs/sigic-geonode-wrapper/bin/activate
-
-pip install Django==4.2.9
-
-mkdir ~/project_name
-
-GN_VERSION=main # Define la rama o etiqueta desde la que deseas generar el proyecto
-django-admin startproject --template=http://gitlab.geoint.mx/sigic/geonode-compose/-/archive/$GN_VERSION/geonode-compose-main.zip -e py,sh,md,rst,json,yml,ini,env,sample,properties -n monitoring-cron -n Dockerfile project_name ~/project_name
-
-cd ~/project_name
-python create-envfile.py
-```
-
-`create-envfile.py` acepta los siguientes argumentos:
-
-- `--https`: Habilita SSL. Deshabilitado por defecto.
-- `--env_type`:
-  - `prod`: Se desactiva DEBUG y se solicita un certificado válido al servidor ACME de Let's Encrypt.
-  - `test`: Se desactiva DEBUG y se genera un certificado de prueba para pruebas locales.
-  - `dev`: DEBUG está activado y no se genera ningún certificado.
-- `--hostname`: URL que servirá como host de GeoNode (por defecto: localhost).
-- `--email`: Correo electrónico del administrador. Obligatorio si `--env_type` está en `prod`.
-- `--geonodepwd`: Contraseña del administrador de GeoNode.
-- `--geoserverpwd`: Contraseña del administrador de GeoServer.
-- `--pgpwd`: Contraseña del administrador de PostgreSQL.
-- `--dbpwd`: Contraseña del usuario de la base de datos de GeoNode.
-- `--geodbpwd`: Contraseña del usuario de la base de datos geoespacial.
-- `--clientid`: ID de cliente OAuth2 de GeoServer para GeoNode.
-- `--clientsecret`: Secreto del cliente OAuth2 de GeoServer para GeoNode.
-
-```bash
-docker compose build
-docker compose up -d
-```
-
 
 
 ## Iniciar tu servidor usando Docker
@@ -304,6 +251,22 @@ cd sigic-geonode-wrapper
 python3 create-envfile.py —env_type=dev —hostname=ip/host/dominio
 
 ```
+El comando create-envfile.py acepta los siguientes argumentos:
+
+--https: Habilita SSL. Deshabilitado por defecto.
+--env_type:
+   prod: Se desactiva DEBUG y se solicita un certificado válido al servidor ACME de Let's Encrypt.
+   test: Se desactiva DEBUG y se genera un certificado de prueba para pruebas locales.
+   dev: DEBUG está activado y no se genera ningún certificado.
+--hostname: URL que servirá como host de GeoNode (por defecto: localhost).
+--email: Correo electrónico del administrador. Obligatorio si --env_type está en prod.
+--geonodepwd: Contraseña del administrador de GeoNode.
+--geoserverpwd: Contraseña del administrador de GeoServer.
+--pgpwd: Contraseña del administrador de PostgreSQL.
+--dbpwd: Contraseña del usuario de la base de datos de GeoNode.
+--geodbpwd: Contraseña del usuario de la base de datos geoespacial.
+--clientid: ID de cliente OAuth2 de GeoServer para GeoNode.
+--clientsecret: Secreto del cliente OAuth2 de GeoServer para GeoNode.
 
 El comando `create-envfile.py` debe adaptarse a la configuración específica de cada entorno.  
 Por ejemplo, si estás trabajando en una máquina virtual local o en una red privada, puedes usar la IP de la VM como  `--hostname`, o bien un nombre de dominio si ya cuentas con uno asignado públicamente.
@@ -328,7 +291,7 @@ Este comando modifica los permisos del archivo, otorgándole al usuario actual l
 **4. Crear la red Docker externa**
 Debido a características particulares de la infraestructura de red disponible es necesario crear manualmente una red Docker externa con ciertas modificaciones.
 
-> ⚠️ En condiciones normales no se requeriría este paso, pero en este entorno es obligatorio para que los contenedores se comuniquen correctamente entre sí.
+> ⚠️ Normalmente, las condiciones de red serían idóneas y no se requeriría este paso, pero en el caso de correr los servicios en recursos dentro de NIMBUS, es necesario para que los contenedores se ejecuten correctamente.
 
 Utiliza el script incluido en el repositorio:
 
@@ -356,7 +319,7 @@ En este caso, simplemente espere unos minutos y vuelva a ejecutar el comando
 Abre tu navegador e ingresa:
 
 ```
-http://<TU_IP>:8000
+http://<TU_IP>
 ```
 
 Puedes conocer tu IP con:
