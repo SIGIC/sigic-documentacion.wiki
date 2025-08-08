@@ -275,7 +275,7 @@ Esto permitirá hasta 200 conexiones simultáneas en PostgreSQL.
   
 Para levantar GeoNode de manera local en tu máquina virtual, puedes consultar la siguiente guía:
 
-En esta guía encontrarás cómo clonar el repositorio oficial ([Geonode Compose] (https://github.com/CentroGeo/sigic-geonode-wrapper.git), configurar correctamente el entorno, ejecutar los scripts necesarios y levantar todos los servicios con Docker. También se incluyen instrucciones para actualizar el proyecto y resolver posibles problemas durante el despliegue local.
+En esta guía encontrarás cómo clonar el repositorio oficial [Geonode Compose](https://github.com/CentroGeo/sigic-geonode-wrapper.git), configurar correctamente el entorno, ejecutar los scripts necesarios y levantar todos los servicios con Docker. También se incluyen instrucciones para actualizar el proyecto y resolver posibles problemas durante el despliegue local.
 
 </div>
 
@@ -377,7 +377,7 @@ Sigue estos pasos para *actualizar el código y reconstruir solo si es necesario
 **Paso 1: Ir al directorio del proyecto**
 
 ```
-cd [~/sigic-geonode-wrapper]
+cd ~/sigic-geonode-wrapper
 ```
 
 **Paso 2: Verifica si tienes cambios locales (opcional)**
