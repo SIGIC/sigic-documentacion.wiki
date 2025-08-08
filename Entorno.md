@@ -115,7 +115,7 @@ docker run hello-world
 </div>
 
 
-# SIGIC Geonode
+# SIGIC GeoNode Wrapper
 <div align="justify">
 
 Proyecto plantilla de GeoNode. Genera un proyecto Django con soporte para GeoNode.
@@ -271,7 +271,7 @@ Esto permitirá hasta 200 conexiones simultáneas en PostgreSQL.
 
 ---
 
-# Guía para levantar GeoNode SIGIC localmente
+# Guía para levantar GeoNode  Wrapper SIGIC localmente
   
 Para levantar GeoNode de manera local en tu máquina virtual, puedes consultar la siguiente guía:
 
