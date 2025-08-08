@@ -253,33 +253,36 @@ cd sigic-geonode-wrapper
 python3 create-envfile.py —env_type=dev —hostname=ip/host/dominio
 
 ```
-El comando create-envfile.py acepta los siguientes argumentos:
 
---https: Habilita SSL. Deshabilitado por defecto.
---env_type:
-   prod: Se desactiva DEBUG y se solicita un certificado válido al servidor ACME de Let's Encrypt.
-   test: Se desactiva DEBUG y se genera un certificado de prueba para pruebas locales.
-   dev: DEBUG está activado y no se genera ningún certificado.
---hostname: URL que servirá como host de GeoNode (por defecto: localhost).
---email: Correo electrónico del administrador. Obligatorio si --env_type está en prod.
---geonodepwd: Contraseña del administrador de GeoNode.
---geoserverpwd: Contraseña del administrador de GeoServer.
---pgpwd: Contraseña del administrador de PostgreSQL.
---dbpwd: Contraseña del usuario de la base de datos de GeoNode.
---geodbpwd: Contraseña del usuario de la base de datos geoespacial.
---clientid: ID de cliente OAuth2 de GeoServer para GeoNode.
---clientsecret: Secreto del cliente OAuth2 de GeoServer para GeoNode.
+El comando `create-envfile.py` acepta los siguientes argumentos:
 
-El comando `create-envfile.py` debe adaptarse a la configuración específica de cada entorno.  
-Por ejemplo, si estás trabajando en una máquina virtual local o en una red privada, puedes usar la IP de la VM como  `--hostname`, o bien un nombre de dominio si ya cuentas con uno asignado públicamente.
+`--https`: Habilita SSL. Deshabilitado por defecto.
 
-`--env_type:`
-Define el tipo de entorno SSL:
+`--env_type`:  
+  Define el tipo de entorno. Los valores posibles son:
+  - `prod`: Se desactiva `DEBUG` y se solicita un certificado válido al servidor ACME de Let's Encrypt.
+  - `test`: Se desactiva `DEBUG` y se genera un certificado de prueba para pruebas locales.
+  - `dev`: `DEBUG` está activado y no se genera ningún certificado.
 
-`dev:` DEBUGSSL está habilitado, pero no se genera ningún certificado.
+`--hostname`: URL que servirá como host de GeoNode.  *(Por defecto: `localhost`)*
 
-`--hostname:`
-La URL donde se servirá GeoNode. Por defecto es localhost.
+`--email`: Correo electrónico del administrador.  
+  **Obligatorio si** `--env_type` es `prod`.
+
+`--geonodepwd`: Contraseña del administrador de GeoNode.
+
+`--geoserverpwd`: Contraseña del administrador de GeoServer.
+
+`--pgpwd`: Contraseña del administrador de PostgreSQL.
+
+`--dbpwd`: Contraseña del usuario de la base de datos de GeoNode.
+
+`--geodbpwd`: Contraseña del usuario de la base de datos geoespacial.
+
+`--clientid`: ID de cliente OAuth2 de GeoServer para GeoNode.
+
+`--clientsecret`: Secreto del cliente OAuth2 de GeoServer para GeoNode.
+
 
 **3. Da permisos a scripts**
 
