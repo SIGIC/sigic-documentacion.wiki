@@ -35,7 +35,9 @@ sudo apt install -y apt-transport-https ca-certificates curl gnupg lsb-release s
 ## 2. Hardening básico del sistema
 
 **2.1 Configurar el firewall con UFW**
-*Opcional* – Este paso solo es necesario si el servidor está expuesto directamente a internet. En ese caso, se recomienda habilitar el firewall UFW y abrir únicamente los puertos requeridos para la operación del sistema (por ejemplo, SSH, HTTP y/o HTTPS).
+
+
+*Opcional*: Este paso solo es necesario si el servidor está expuesto directamente a internet. En ese caso, se recomienda habilitar el firewall UFW y abrir únicamente los puertos requeridos para la operación del sistema (por ejemplo, SSH, HTTP y/o HTTPS).
 La configuración mostrada a continuación es únicamente de referencia; debe ajustarse según las necesidades y políticas de seguridad de cada entorno.
 
 Comandos:
