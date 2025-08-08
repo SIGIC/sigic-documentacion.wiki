@@ -345,7 +345,7 @@ Sigue estos pasos para *actualizar el código y reconstruir solo si es necesario
 **Paso 1: Ir al directorio del proyecto**
 
 ```
-cd ~/sigic-geonode-wrapper
+cd sigic-geonode-wrapper
 ```
 
 **Paso 2: Verifica si tienes cambios locales (opcional)**
