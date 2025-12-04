@@ -343,9 +343,7 @@ La tabla incluida a continuación se construye con base en las columnas definida
 
 Se excluyen de esta tabla, con fines de ejemplificación, los campos **Fecha de creación** y **Fecha de última actualización**, en virtud de que dichos elementos forman parte de la lógica propia de implementación.
 
----
-
-## 1.1 Identificador (O)
+1.1 Identificador (O)
 
 - **Campo:** `mxm:identificador`  
 - **Nombre en el estándar internacional:** `datacite:identifier`  
@@ -356,9 +354,7 @@ Se excluyen de esta tabla, con fines de ejemplificación, los campos **Fecha de 
 - **Repetibilidad:** No  
 - **Ejemplo:** https://doi.org/10.1234/abc
 
----
-
-## 1.2 Título del recurso/elemento (O)
+1.2 Título del recurso/elemento (O)
 
 - **Campo:** `mxm:titulo`  
 - **Nombre en el estándar internacional:** `dc:title`  
@@ -369,9 +365,7 @@ Se excluyen de esta tabla, con fines de ejemplificación, los campos **Fecha de 
 - **Repetibilidad:** No  
 - **Ejemplo:** Atlas de Cuencas de México
 
----
-
-## 1.3 Autor (O)
+1.3 Autor (O)
 
 - **Campo:** `mxm:autor`  
 - **Nombre en el estándar internacional:** `dc:creator`  
@@ -382,9 +376,7 @@ Se excluyen de esta tabla, con fines de ejemplificación, los campos **Fecha de 
 - **Repetibilidad:** No  
 - **Ejemplo:** García, Juan
 
----
-
-## 1.4 Resumen del elemento (Opc)
+1.4 Resumen del elemento (Opc)
 
 - **Campo:** `mxm:resumen`  
 - **Nombre en el estándar internacional:** `dct:abstract`  
@@ -395,9 +387,7 @@ Se excluyen de esta tabla, con fines de ejemplificación, los campos **Fecha de 
 - **Repetibilidad:** No  
 - **Ejemplo:** Estudio sobre la distribución de cuencas en México
 
----
-
-## 1.5 Fecha de publicación (O)
+1.5 Fecha de publicación (O)
 
 - **Campo:** `mxm:fecha_publicacion`  
 - **Nombre en el estándar internacional:** `dct:issued`  
@@ -408,9 +398,7 @@ Se excluyen de esta tabla, con fines de ejemplificación, los campos **Fecha de 
 - **Repetibilidad:** No  
 - **Ejemplo:** 2025-01-15
 
----
-
-## 1.6 Fecha de creación (O)
+1.6 Fecha de creación (O)
 
 - **Campo:** `mxm:fecha_creacion`  
 - **Nombre en el estándar internacional:** `dct:created`  
@@ -421,9 +409,7 @@ Se excluyen de esta tabla, con fines de ejemplificación, los campos **Fecha de 
 - **Repetibilidad:** No  
 - **Ejemplo:** 2024-11-10
 
----
-
-## 1.7 Fecha de actualización (C)
+1.7 Fecha de actualización (C)
 
 - **Campo:** `mxm:fecha_actualizacion`  
 - **Nombre en el estándar internacional:** `dct:modified`  
@@ -434,9 +420,9 @@ Se excluyen de esta tabla, con fines de ejemplificación, los campos **Fecha de 
 - **Repetibilidad:** No  
 - **Ejemplo:** 2025-09-20
 
----
 
-## 1.8 Licencia del elemento (O)
+
+1.8 Licencia del elemento (O)
 
 - **Campo:** `mxm:licencia`  
 - **Nombre en el estándar internacional:** `dc:rights`  
@@ -447,9 +433,9 @@ Se excluyen de esta tabla, con fines de ejemplificación, los campos **Fecha de 
 - **Repetibilidad:** No  
 - **Ejemplo:** https://creativecommons.org/licenses/by/4.0/
 
----
 
-## 1.9 Idioma del elemento (O)
+
+1.9 Idioma del elemento (O)
 
 - **Campo:** `mxm:idioma`  
 - **Nombre en el estándar internacional:** `dc:language`  
@@ -460,9 +446,9 @@ Se excluyen de esta tabla, con fines de ejemplificación, los campos **Fecha de 
 - **Repetibilidad:** No  
 - **Ejemplo:** es
 
----
 
-## 1.10 Palabras clave (O)
+
+1.10 Palabras clave (O)
 
 - **Campo:** `mxm:palabras_clave`  
 - **Nombre en el estándar internacional:** `dc:subject`  
@@ -473,9 +459,8 @@ Se excluyen de esta tabla, con fines de ejemplificación, los campos **Fecha de 
 - **Repetibilidad:** Sí  
 - **Ejemplo:** geografía; hidrología; México
 
----
 
-## 1.11 Institución afiliada del elemento (O)
+1.11 Institución afiliada del elemento (O)
 
 - **Campo:** `mxm:institucion`  
 - **Nombre en el estándar internacional:** `dc:publisher`  
@@ -486,9 +471,8 @@ Se excluyen de esta tabla, con fines de ejemplificación, los campos **Fecha de 
 - **Repetibilidad:** Sí  
 - **Ejemplo:** `{"id": "https://ror.org/XXXXXXXXX", "label": "CentroGeo"}`
 
----
 
-## 1.12 Perfil temático al que corresponde el elemento (O)
+1.12 Perfil temático al que corresponde el elemento (O)
 
 - **Campo:** `mxm:perfil_recurso`  
 - **Nombre en el estándar internacional:** `dct:type`  
@@ -514,7 +498,7 @@ Se excluyen de esta tabla, con fines de ejemplificación, los campos **Fecha de 
 
 
 
-## 1.14 Cobertura temporal del recurso (Opc)
+1.14 Cobertura temporal del recurso (Opc)
 
 - **Campo:** `mxm:cobertura_tamporal`  
 - **Nombre en el estándar internacional:** `dct:temporal`  
@@ -525,9 +509,8 @@ Se excluyen de esta tabla, con fines de ejemplificación, los campos **Fecha de 
 - **Repetibilidad:** No  
 - **Ejemplo:** 2025-01-01/2025-12-31
 
----
 
-## 1.15 Cobertura espacial/territorial del recurso (C)
+1.15 Cobertura espacial/territorial del recurso (C)
 
 - **Campo:** `mxm:cobertura_espacial`  
 - **Nombre en el estándar internacional:** `dct:spatial`  
@@ -538,9 +521,8 @@ Se excluyen de esta tabla, con fines de ejemplificación, los campos **Fecha de 
 - **Repetibilidad:** No  
 - **Ejemplo:** MX; 19.2,-99.3,19.5,-98.9
 
----
 
-## 1.16 Página web del recurso (O)
+1.16 Página web del recurso (O)
 
 - **Campo:** `mxm:url_recurso`  
 - **Nombre en el estándar internacional:** `schema:url`  
@@ -553,7 +535,7 @@ Se excluyen de esta tabla, con fines de ejemplificación, los campos **Fecha de 
 
 ---
 
-## 1.17 Correo de contacto (O)
+1.17 Correo de contacto (O)
 
 - **Campo:** `mxm:correo_contacto`  
 - **Nombre en el estándar internacional:** `schema:email`  
