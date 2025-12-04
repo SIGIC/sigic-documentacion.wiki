@@ -483,8 +483,6 @@ Se excluyen de esta tabla, con fines de ejemplificación, los campos **Fecha de 
 - **Repetibilidad:** No  
 - **Ejemplo:** datos_geoespaciales
 
----
-
 1.13 Número de versión del recurso (Opc)
 
 - **Campo:** `mxm:version`  
@@ -551,7 +549,6 @@ Se excluyen de esta tabla, con fines de ejemplificación, los campos **Fecha de 
 
 Los perfiles temáticos extendidos deben aplicarse a los recursos correspondientes, complementando al Núcleo Mínimo. Es importante destacar que estos perfiles no son limitativos. Un mismo recurso puede cumplir con las características de varios perfiles temáticos, los campos de los perfiles temáticos que apliquen deberán integrarse de manera conjunta y declararse con el subprefijo nacional correspondiente (Sección 9.3.2), antepuesto al nombre del campo.
 
----
 
 ## A2.1 Recursos Geoespaciales
 
