@@ -77,15 +77,15 @@ Los estándares que se detallan a continuación conforman la base normativa para
 
 | Recurso                             | Estándar(es) Internacional(es)             |
 |------------------------------------|--------------------------------------------|
-| Producción científica (artículos, tesis, documentación) | Dublin Core / DataCite, ORCID               |
-| Conjuntos de datos (datasets)      | DataCite / JSON-LD                         |
-| Recursos geoespaciales             | ISO 19115 / ISO 19139, OGC                 |
-| Proyectos de investigación         | CERIF / DataCite                           |
-| Eventos y actividades científicas  | Dublin Core / Schema.org                   |
-| Infraestructura científica         | CERIF / Schema.org                         |
-| Perfiles de investigadores         | ORCID / CERIF                              |
-| Material de divulgación            | Dublin Core / Schema.org                   |
-| Recursos multilingües              | Dublin Core + ISO639-3                     |
+| Producción científica (artículos, tesis, documentación) | [Dublin Core](https://www.dublincore.org/) / [DataCite](https://datacite.org/), [ORCID](https://orcid.org/)               |
+| Conjuntos de datos (datasets)      | [DataCite](https://datacite.org/)/ [JSON-LD](https://json-ld.org/)                        |
+| Recursos geoespaciales             | [ISO 19115](https://www.iso.org/standard/53798.html) / [ISO 19139](https://www.iso.org/standard/67253.html), OGC                 |
+| Proyectos de investigación         | [CERIF](https://eurocris.org/services/main-features-cerif) /[DataCite](https://datacite.org/)                          |
+| Eventos y actividades científicas  | [Dublin Core](https://www.dublincore.org/)/ [Schema.org](https://schema.org/)                   |
+| Infraestructura científica         | [CERIF](https://eurocris.org/services/main-features-cerif) / [Schema.org](https://schema.org/)                        |
+| Perfiles de investigadores         | [ORCID](https://orcid.org/) /[CERIF](https://eurocris.org/services/main-features-cerif)                              |
+| Material de divulgación            | [Dublin Core](https://www.dublincore.org/) / [Schema.org](https://schema.org/)                  |
+| Recursos multilingües              | [Dublin Core](https://www.dublincore.org/) + [ISO639-3](https://iso639-3.sil.org/code_tables/639/data)                     |
 
 # 7. Ciclo de Vida de los Metadatos
 
