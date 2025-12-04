@@ -331,3 +331,569 @@ Las instituciones que requieran definir elementos adicionales deberán:
 - Respetar la estructura general del modelo y evitar duplicidades.
 
 Cada nuevo perfil temático deberá registrarse en el Anexo A2, y sus elementos documentarse, con su mapeo correspondiente.
+
+
+
+
+# Anexo A1. Núcleo Mínimo
+
+El presente anexo establece el conjunto mínimo de campos de metadatos que todo sistema, repositorio o plataforma debe implementar para asegurar la interoperabilidad, trazabilidad, descubrimiento y reutilización de los recursos de información, conforme a los principios de gestión de datos establecidos en este documento y en alineación con las buenas prácticas internacionales en materia de metadatos.
+
+La tabla incluida a continuación se construye con base en las columnas definidas en la Sección 8.3. El atributo **Idioma** es aplicable a todos los campos y deberá especificarse estrictamente en español.
+
+Se excluyen de esta tabla, con fines de ejemplificación, los campos **Fecha de creación** y **Fecha de última actualización**, en virtud de que dichos elementos forman parte de la lógica propia de implementación.
+
+---
+
+## 1.1 Identificador (O)
+
+- **Campo:** `mxm:identificador`  
+- **Nombre en el estándar internacional:** `datacite:identifier`  
+- **Referencia URI:** https://schema.datacite.org/meta/kernel-4.5/metadata.xsd  
+- **Descripción:** Identificador único del recurso  
+- **Tipo de dato:** Texto / URI  
+- **Dominio de valores:** DOI, Handle, ARK, URL, ISBN, ISSN  
+- **Repetibilidad:** No  
+- **Ejemplo:** https://doi.org/10.1234/abc
+
+---
+
+## 1.2 Título del recurso/elemento (O)
+
+- **Campo:** `mxm:titulo`  
+- **Nombre en el estándar internacional:** `dc:title`  
+- **Referencia URI:** http://purl.org/dc/elements/1.1/title  
+- **Descripción:** Nombre oficial o asignado al recurso  
+- **Tipo de dato:** Texto  
+- **Dominio de valores:** Libre  
+- **Repetibilidad:** No  
+- **Ejemplo:** Atlas de Cuencas de México
+
+---
+
+## 1.3 Autor (O)
+
+- **Campo:** `mxm:autor`  
+- **Nombre en el estándar internacional:** `dc:creator`  
+- **Referencia URI:** http://purl.org/dc/elements/1.1/creator  
+- **Descripción:** Nombre del autor del recurso  
+- **Tipo de dato:** Texto  
+- **Dominio de valores:** Libre  
+- **Repetibilidad:** No  
+- **Ejemplo:** García, Juan
+
+---
+
+## 1.4 Resumen del elemento (Opc)
+
+- **Campo:** `mxm:resumen`  
+- **Nombre en el estándar internacional:** `dct:abstract`  
+- **Referencia URI:** http://purl.org/dc/terms/abstract  
+- **Descripción:** Descripción general o sumario del recurso  
+- **Tipo de dato:** Texto  
+- **Dominio de valores:** Libre  
+- **Repetibilidad:** No  
+- **Ejemplo:** Estudio sobre la distribución de cuencas en México
+
+---
+
+## 1.5 Fecha de publicación (O)
+
+- **Campo:** `mxm:fecha_publicacion`  
+- **Nombre en el estándar internacional:** `dct:issued`  
+- **Referencia URI:** http://purl.org/dc/terms/issued  
+- **Descripción:** Fecha de publicación del recurso  
+- **Tipo de dato:** Fecha  
+- **Dominio de valores:** ISO 8601 - YYYY-MM-DD  
+- **Repetibilidad:** No  
+- **Ejemplo:** 2025-01-15
+
+---
+
+## 1.6 Fecha de creación (O)
+
+- **Campo:** `mxm:fecha_creacion`  
+- **Nombre en el estándar internacional:** `dct:created`  
+- **Referencia URI:** http://purl.org/dc/terms/created  
+- **Descripción:** Fecha en que el recurso fue creado o compilado  
+- **Tipo de dato:** Fecha  
+- **Dominio de valores:** ISO 8601 - YYYY-MM-DD  
+- **Repetibilidad:** No  
+- **Ejemplo:** 2024-11-10
+
+---
+
+## 1.7 Fecha de actualización (C)
+
+- **Campo:** `mxm:fecha_actualizacion`  
+- **Nombre en el estándar internacional:** `dct:modified`  
+- **Referencia URI:** http://purl.org/dc/terms/modified  
+- **Descripción:** Fecha de última modificación o revisión del recurso  
+- **Tipo de dato:** Fecha  
+- **Dominio de valores:** ISO 8601 - YYYY-MM-DD  
+- **Repetibilidad:** No  
+- **Ejemplo:** 2025-09-20
+
+---
+
+## 1.8 Licencia del elemento (O)
+
+- **Campo:** `mxm:licencia`  
+- **Nombre en el estándar internacional:** `dc:rights`  
+- **Referencia URI:** http://purl.org/dc/elements/1.1/rights  
+- **Descripción:** Tipo de licencia o condiciones de uso del recurso  
+- **Tipo de dato:** Texto / URI  
+- **Dominio de valores:** SPDX / CC  
+- **Repetibilidad:** No  
+- **Ejemplo:** https://creativecommons.org/licenses/by/4.0/
+
+---
+
+## 1.9 Idioma del elemento (O)
+
+- **Campo:** `mxm:idioma`  
+- **Nombre en el estándar internacional:** `dc:language`  
+- **Referencia URI:** http://purl.org/dc/elements/1.1/language  
+- **Descripción:** Idioma principal del recurso  
+- **Tipo de dato:** Código  
+- **Dominio de valores:** Código de idioma ISO 639-1 (2 letras)  
+- **Repetibilidad:** No  
+- **Ejemplo:** es
+
+---
+
+## 1.10 Palabras clave (O)
+
+- **Campo:** `mxm:palabras_clave`  
+- **Nombre en el estándar internacional:** `dc:subject`  
+- **Referencia URI:** http://purl.org/dc/elements/1.1/subject  
+- **Descripción:** Términos o frases que describen el contenido del recurso  
+- **Tipo de dato:** Texto  
+- **Dominio de valores:** Libre  
+- **Repetibilidad:** Sí  
+- **Ejemplo:** geografía; hidrología; México
+
+---
+
+## 1.11 Institución afiliada del elemento (O)
+
+- **Campo:** `mxm:institucion`  
+- **Nombre en el estándar internacional:** `dc:publisher`  
+- **Referencia URI:** http://purl.org/dc/elements/1.1/publisher  
+- **Descripción:** Entidad responsable de publicar o mantener el recurso  
+- **Tipo de dato:** Referencia a Institución (ID/URI) + etiqueta  
+- **Dominio de valores:** ROR, ISNI, URL institucional oficial o ID interno  
+- **Repetibilidad:** Sí  
+- **Ejemplo:** `{"id": "https://ror.org/XXXXXXXXX", "label": "CentroGeo"}`
+
+---
+
+## 1.12 Perfil temático al que corresponde el elemento (O)
+
+- **Campo:** `mxm:perfil_recurso`  
+- **Nombre en el estándar internacional:** `dct:type`  
+- **Referencia URI:** http://purl.org/dc/terms/type  
+- **Descripción:** Perfil temático correspondiente  
+- **Tipo de dato:** Texto  
+- **Dominio de valores:** Catálogo controlado  
+- **Repetibilidad:** No  
+- **Ejemplo:** datos_geoespaciales
+
+---
+
+## 1.13 Número de versión del recurso (Opc)
+
+- **Campo:** `mxm:version`  
+- **Nombre en el estándar internacional:** `dct:hasVersion`  
+- **Referencia URI:** http://purl.org/dc/terms/hasVersion  
+- **Descripción:** Número o designación de la versión del recurso  
+- **Tipo de dato:** Texto  
+- **Dominio de valores:** Libre  
+- **Repetibilidad:** No  
+- **Ejemplo:** v1.2
+
+---
+
+## 1.14 Cobertura temporal del recurso (Opc)
+
+- **Campo:** `mxm:cobertura_tamporal`  
+- **Nombre en el estándar internacional:** `dct:temporal`  
+- **Referencia URI:** http://purl.org/dc/terms/temporal  
+- **Descripción:** Periodo temporal cubierto por el recurso (fecha, año o rango)  
+- **Tipo de dato:** Fecha / Intervalo  
+- **Dominio de valores:** ISO 8601 - YYYY-MM-DD/YYYY-MM-DD  
+- **Repetibilidad:** No  
+- **Ejemplo:** 2025-01-01/2025-12-31
+
+---
+
+## 1.15 Cobertura espacial/territorial del recurso (C)
+
+- **Campo:** `mxm:cobertura_espacial`  
+- **Nombre en el estándar internacional:** `dct:spatial`  
+- **Referencia URI:** http://purl.org/dc/terms/spatial  
+- **Descripción:** Área geográfica cubierta por el recurso (país, región, bbox)  
+- **Tipo de dato:** Texto / Código / Coordenadas  
+- **Dominio de valores:** BBOX  
+- **Repetibilidad:** No  
+- **Ejemplo:** MX; 19.2,-99.3,19.5,-98.9
+
+---
+
+## 1.16 Página web del recurso (O)
+
+- **Campo:** `mxm:url_recurso`  
+- **Nombre en el estándar internacional:** `schema:url`  
+- **Referencia URI:** https://schema.org/url  
+- **Descripción:** Página web donde el recurso puede ser consultado  
+- **Tipo de dato:** URI  
+- **Dominio de valores:** URL  
+- **Repetibilidad:** No  
+- **Ejemplo:** https://datos.centrogeo.org/item/123
+
+---
+
+## 1.17 Correo de contacto (O)
+
+- **Campo:** `mxm:correo_contacto`  
+- **Nombre en el estándar internacional:** `schema:email`  
+- **Referencia URI:** https://schema.org/email  
+- **Descripción:** Dirección de correo electrónico del responsable o contacto técnico  
+- **Tipo de dato:** Texto / URI  
+- **Dominio de valores:** Email válido  
+- **Repetibilidad:** No  
+- **Ejemplo:** contacto@centrogeo.mx
+
+
+# Anexo A2. Perfiles Temáticos de Metadatos
+
+Los perfiles temáticos extendidos deben aplicarse a los recursos correspondientes, complementando al Núcleo Mínimo. Es importante destacar que estos perfiles no son limitativos. Un mismo recurso puede cumplir con las características de varios perfiles temáticos, los campos de los perfiles temáticos que apliquen deberán integrarse de manera conjunta y declararse con el subprefijo nacional correspondiente (Sección 9.3.2), antepuesto al nombre del campo.
+
+---
+
+## A2.1 Recursos Geoespaciales
+
+Información que representa fenómenos geográficos o territoriales mediante geometrías, imágenes o cartografía digital. Comprende:
+
+- Vectoriales: SHP, GeoPackage, GeoJSON, entre otros
+- Raster: imágenes satelitales, ortofotos, entre otros
+- Cartografía procesada: mapas temáticos, capas digitales, entre otros
+
+### 2.1.1 Tema principal (O)
+- **Campo:** `mxmgeo:tema`
+- **Nombre en el estándar internacional:** `dcs:subject`
+- **Referencia URI:** http://purl.org/dc/elements/1.1/subject
+- **Descripción:** Temática principal de la capa según Norma Técnica
+- **Tipo de dato:** Texto
+- **Dominio de valores:** Libre
+- **Repetibilidad:** Sí
+- **Ejemplo:** hidrografía; cuencas
+
+### 2.1.2 Grupo de datos (C)
+- **Campo:** `mxmgeo:grupo_datos`
+- **Nombre en el estándar internacional:** `dct:isPartOf`
+- **Referencia URI:** http://purl.org/dc/terms/isPartOf
+- **Descripción:** Grupo general relacionado con el contenido cartográfico
+- **Tipo de dato:** Texto
+- **Dominio de valores:** Libre
+- **Repetibilidad:** No
+- **Ejemplo:** Atlas Hidrológico Nacional
+
+### 2.1.3 Frecuencia de mantenimiento (C)
+- **Campo:** `mxmgeo:frecuencia_mantenimiento`
+- **Nombre en el estándar internacional:** `dct:accrualPeriodicity`
+- **Referencia URI:** http://purl.org/dc/terms/accrualPeriodicity
+- **Descripción:** Frecuencia de actualización del conjunto de datos
+- **Tipo de dato:** Texto
+- **Dominio de valores:** DCMI Periodicity / diaria, mensual, anual
+- **Repetibilidad:** No
+- **Ejemplo:** anual
+
+### 2.1.4 Estructura de datos (C)
+- **Campo:** `mxmgeo:tipo_dato_espacial`
+- **Nombre en el estándar internacional:** `gmd:MD_SpatialRepresentationTypeCode`
+- **Referencia URI:** Schema Documentation for gmd
+- **Descripción:** Tipo de representación espacial
+- **Tipo de dato:** Texto
+- **Dominio de valores:** vectorial, cuadriculada / raster, tabla de texto, TIN, modelo estéreo, video
+- **Repetibilidad:** No
+- **Ejemplo:** vectorial
+
+### 2.1.5 Tipo de geometría (C)
+- **Campo:** `mxmgeo:tipo_geometria`
+- **Nombre en el estándar internacional:** `gmd:MD_GeometricObjectTypeCode`
+- **Referencia URI:** Schema Documentation for gmd
+- **Descripción:** Tipo de geometría
+- **Tipo de dato:** Texto
+- **Dominio de valores:** punto, línea o polígono
+- **Repetibilidad:** Sí
+- **Ejemplo:** Polígono
+
+### 2.1.6 Tamaño del archivo (C)
+- **Campo:** `mxmgeo:tamano_archivo`
+- **Nombre en el estándar internacional:** `dcat:byteSize`
+- **Referencia URI:** Vocabulario del catálogo de datos (DCAT) - Versión 3
+- **Descripción:** Tamaño del archivo en bytes/MB
+- **Tipo de dato:** Número
+- **Dominio de valores:** >= 0
+- **Repetibilidad:** No
+- **Ejemplo:** 45.2 MB
+
+### 2.1.7 Formato (C)
+- **Campo:** `mxmgeo:formato`
+- **Nombre en el estándar internacional:** `md:MD_Format`
+- **Referencia URI:** Schema Documentation for gmd
+- **Descripción:** Indica el formato en que el recurso geoespacial está disponible
+- **Tipo de dato:** Texto
+- **Dominio de valores:** GeoJSON, GPKG, CSV, XLSX, SHP, TIFF
+- **Repetibilidad:** Sí
+- **Ejemplo:** GeoJSON, GPKG
+
+### 2.1.8 Fecha de referencia (O)
+- **Campo:** `mxmgeo:fecha_referencia`
+- **Nombre en el estándar internacional:** `gmd:EX_TemporalExtent`
+- **Referencia URI:** Schema Documentation for gmd
+- **Descripción:** Fecha o periodo de referencia del contenido
+- **Tipo de dato:** Fecha
+- **Dominio de valores:** ISO 8601 - YYYY-MM-DD/YYYY-MM-DD
+- **Repetibilidad:** No
+- **Ejemplo:** 2024-01-01/2024-12-31
+
+### 2.1.9 Coordenadas máximas y mínimas (O)
+- **Campo:** `mxmgeo:coord_min_max`
+- **Nombre en el estándar internacional:** `gmd:EX_GeographicBoundingBox`
+- **Referencia URI:** Schema Documentation for gmd
+- **Descripción:** Extensión geográfica (minlon, minlat, maxlon, maxlat)
+- **Tipo de dato:** Coordenadas
+- **Dominio de valores:** 4 números decimales en WGS84
+- **Repetibilidad:** No
+- **Ejemplo:** -99.1, 19.4, -98.9, 19.6
+
+### 2.1.10 Sistema de referencia (C)
+- **Campo:** `mxmgeo:srid`
+- **Nombre en el estándar internacional:** `gmd:referenceSystemInfo`
+- **Referencia URI:** NIEM 2.1 gmd:MD_ReferenceSystem
+- **Descripción:** Sistema de referencia espacial
+- **Tipo de dato:** Texto
+- **Dominio de valores:** Código EPSG
+- **Repetibilidad:** No
+- **Ejemplo:** EPSG:4326
+
+### 2.1.11 Linaje (O)
+- **Campo:** `mxmgeo:linaje`
+- **Nombre en el estándar internacional:** `gmd:LI_Lineage`
+- **Referencia URI:** Schema Documentation for gmd
+- **Descripción:** Descripción del proceso de generación
+- **Tipo de dato:** Texto
+- **Dominio de valores:** Libre
+- **Repetibilidad:** No
+- **Ejemplo:** Integración a partir de ortofotos 2024 e INEGI
+
+### 2.1.12 Detalle de entidades y atributos (C)
+- **Campo:** `mxmgeo:detalle_atributos`
+- **Nombre en el estándar internacional:** `gmd:contentInfo`
+- **Referencia URI:** NIEM 3.1 gmd:contentInfo
+- **Descripción:** Número de entidades/atributos y su descripción
+- **Tipo de dato:** Texto
+- **Dominio de valores:** Libre
+- **Repetibilidad:** No
+- **Ejemplo:** 10 capas; 45 atributos
+
+
+# Anexo A3. Vocabularios Controlados
+
+Este anexo define los vocabularios controlados aplicables a los campos del modelo. Su función es asegurar uniformidad terminológica, validación técnica y compatibilidad con estándares internacionales.
+
+## Convenciones aplicables:
+
+- Los campos con vocabulario controlado deben emplear exclusivamente los términos definidos o referidos en este anexo.
+- Los valores se expresan mediante notaciones oficiales y estables de los catálogos de origen.
+- Cada notación debe acompañarse de una etiqueta en español para efectos de visualización.
+- Las etiquetas visibles al usuario estarán en español; únicamente en exportaciones para interoperabilidad podrá añadirse una etiqueta complementaria en inglés.
+- Los valores deberán cumplir las reglas de formato establecidas por su vocabulario.
+- Los catálogos internos son responsabilidad de la entidad administradora del modelo.
+
+---
+
+## Criterios y vocabularios por campo
+
+### **licencia**
+
+- **Definición:** Tipo de licencia o condiciones de uso del recurso.  
+- **Vocabulario:** SPDX / CC  
+- **Tipo de dato:** Código  
+- **Formato:** Código SPDX o URL oficial de licencia  
+- **Ejemplo correcto:** `CC-BY-4.0`  
+- **Ejemplo incorrecto:** `CreativeCommonsFree`
+
+---
+
+### **fecha**
+
+- **Definición:** Fecha de referencia del recurso o del evento asociado.  
+- **Formato válido:**  
+  - Fecha: `YYYY-MM-DD`  
+  - Fecha-hora: `YYYY-MM-DDThh:mm:ss±hh:mm`  
+  - Intervalo: `YYYY-MM-DD/YYYY-MM-DD`  
+- **Ejemplos válidos:**  
+  - `2025-11-11`  
+  - `2024-01-01/2024-12-31`  
+- **Ejemplo incorrecto:** `noviembre 11, 2025`
+
+---
+
+### **idioma**
+
+- **Definición:** Idioma principal en que está expresado el recurso.  
+- **Vocabulario:** ISO 639-1  
+- **Tipo de dato:** Código (2 letras)  
+- **Ejemplo correcto:** `es`  
+- **Ejemplo incorrecto:** `Español`
+
+---
+
+### **perfil temático**
+
+- **Definición:** Clasificación temática a la que pertenece el recurso.  
+- **Vocabulario:** Catálogo controlado  
+- **Tipo de dato:** Texto  
+- **Ejemplo correcto:** `medio_ambiente`  
+- **Ejemplo incorrecto:** `tema_medioambiente`
+
+---
+
+### **cobertura espacial**
+
+- **Definición:** Área geográfica cubierta por el recurso.  
+- **Vocabulario:** ISO 3166 / UN M49 / BBOX  
+- **Tipo de dato:** Código o coordenadas  
+- **Ejemplo correcto:** `MX`  
+- **Ejemplo incorrecto:** `México`
+
+---
+
+### **pais**
+
+- **Definición:** Código del país de la institución responsable.  
+- **Vocabulario:** ISO 3166-1 alfa-2  
+- **Tipo de dato:** Código  
+- **Ejemplo correcto:** `MX`  
+- **Ejemplo incorrecto:** `Mexico`
+
+---
+
+### **disponibilidad_acceso**
+
+- **Definición:** Condiciones de acceso al recurso.  
+- **Vocabulario:** abierto, restringido, embargo, cerrado  
+- **Ejemplo correcto:** `abierto`  
+- **Ejemplo incorrecto:** `público`
+
+---
+
+### **acceso**
+
+- **Definición:** Nivel de apertura o restricción del recurso.  
+- **Vocabulario:** abierto, restringido  
+- **Ejemplo correcto:** `restringido`  
+- **Ejemplo incorrecto:** `cerrado`
+
+---
+
+### **frecuencia_mantenimiento**
+
+- **Definición:** Periodicidad con la que se actualizan los datos.  
+- **Vocabulario:** DCMI Periodicity  
+- **Valores:** diaria, mensual, anual  
+- **Ejemplo correcto:** `anual`  
+- **Ejemplo incorrecto:** `cada año`
+
+---
+
+### **estructura de datos**
+
+- **Definición:** Tipo de representación espacial.  
+- **Vocabulario:** ISO 19115  
+- **Valores:** vectorial, cuadriculada/raster, tabla de texto, TIN, modelo estereoscópico, video  
+- **Ejemplo correcto:** `vectorial`  
+- **Ejemplo incorrecto:** `GeoJSON`
+
+---
+
+### **tipo_geometria**
+
+- **Definición:** Tipo de geometría utilizada en el recurso.  
+- **Valores válidos:** punto, línea o polígono  
+- **Ejemplo correcto:** `polígono`  
+- **Ejemplo incorrecto:** `área`
+
+---
+
+### **formato**
+
+- **Definición:** Formato en que está disponible el recurso.  
+- **Valores válidos:** GeoJSON, GPKG, CSV, XLSX, SHP, TIFF  
+- **Ejemplo correcto:** `GeoJSON`  
+- **Ejemplo incorrecto:** `geojsonfile`
+
+---
+
+### **coordenadas máximas y mínimas**
+
+- **Definición:** Extensión geográfica en orden: minlon, minlat, maxlon, maxlat.  
+- **Formato válido:**  
+  - Texto: `-99.1, 19.4, -98.9, 19.6`  
+  - JSON: `{"bbox":[-99.1,19.4,-98.9,19.6]}`  
+- **Ejemplo incorrecto:** `19.4, -99.1, 19.6, -98.9`
+
+---
+
+### **srid**
+
+- **Definición:** Sistema de referencia espacial usado en el recurso.  
+- **Vocabulario:** Código EPSG  
+- **Ejemplo correcto:** `EPSG:4326`  
+- **Ejemplo incorrecto:** `latlon`
+
+---
+
+## A3.1 Documentación Multilingüe
+
+Se recomienda incluir metadatos en:
+
+- Idioma original del recurso  
+- Español (si no es el idioma original)  
+- Inglés (opcional para visibilidad internacional)
+
+---
+
+## A3.2 Codificación del idioma
+
+Todos los campos textuales multilingües deberán usar código ISO:
+
+- `es` → Español  
+- `en` → Inglés  
+- `fr` → Francés  
+- `nah` → Náhuatl (ISO 639-3)
+
+---
+
+## A3.3 Campos recomendados para multilingüismo
+
+| Campo          | ¿Requiere versión multilingüe? | Comentario técnico                             |
+|----------------|-------------------------------|-------------------------------------------------|
+| Título         | Sí                            | Facilita la identificación del recurso         |
+| Resumen        | Sí                            | Mejora la comprensión general                  |
+| Palabras clave | Sí (idealmente)               | Mejora la recuperación por buscadores          |
+| Tipo de recurso| No                            | Se usa vocabulario controlado                  |
+| Institución    | Opcional                      | Solo si aplica a catálogos internacionales     |
+| Derechos/licencia | No                         | Identificada por URI                           |
+
+---
+
+## A3.4 Consideraciones para lenguas indígenas
+
+- Usar el código ISO 639-3 correspondiente  
+- Registrar adicionalmente:
+  - `lengua_original`: Nombre completo de la lengua en español  
+  - `contexto_linguistico`: Breve descripción del uso o contexto cultural
