@@ -1132,7 +1132,7 @@ Este anexo define los vocabularios controlados aplicables a los campos del model
 - **Ejemplo incorrecto:** `latlon`
 
 
-### A3.1 Documentación Multilingüe
+## A3.1 Documentación Multilingüe
 
 Se recomienda incluir metadatos en:
 
@@ -1141,7 +1141,7 @@ Se recomienda incluir metadatos en:
 - Inglés (opcional para visibilidad internacional)
 
 
-### A3.2 Codificación del idioma
+## A3.2 Codificación del idioma
 
 Todos los campos textuales multilingües deberán usar código ISO:
 
@@ -1150,9 +1150,8 @@ Todos los campos textuales multilingües deberán usar código ISO:
 - `fr` → Francés  
 - `nah` → Náhuatl (ISO 639-3)
 
----
 
-### A3.3 Campos recomendados para multilingüismo
+## A3.3 Campos recomendados para multilingüismo
 
 | Campo          | ¿Requiere versión multilingüe? | Comentario técnico                             |
 |----------------|-------------------------------|-------------------------------------------------|
@@ -1165,7 +1164,7 @@ Todos los campos textuales multilingües deberán usar código ISO:
 
 ---
 
-### A3.4 Consideraciones para lenguas indígenas
+## A3.4 Consideraciones para lenguas indígenas
 
 - Usar el código ISO 639-3 correspondiente  
 - Registrar adicionalmente:
