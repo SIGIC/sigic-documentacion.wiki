@@ -1022,7 +1022,7 @@ Información estructurada en registros o tablas que permite análisis cuantitati
 - **Tipo de dato:** Texto  
 - **Ejemplo:** Tabla con 350 registros y 10 variables; CSV delimitado por coma.
 
-### 2.4.3 Periodo de recolección (C)
+2.4.3 Periodo de recolección (C)
 
 - **Campo:** `mxmtab:periodo_recoleccion`  
 - **Nombre en el estándar internacional:** `datacite:date (dateType='Collected')`  
