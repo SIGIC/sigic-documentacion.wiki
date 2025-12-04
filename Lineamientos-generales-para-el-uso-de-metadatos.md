@@ -992,7 +992,7 @@ Plataformas, aplicaciones y servicios que facilitan la consulta, visualización,
 
 Este anexo define los vocabularios controlados aplicables a los campos del modelo. Su función es asegurar uniformidad terminológica, validación técnica y compatibilidad con estándares internacionales.
 
-## A3.1 Convenciones aplicables:
+## Convenciones aplicables:
 
 - Los campos con vocabulario controlado deben emplear exclusivamente los términos definidos o referidos en este anexo.
 - Los valores se expresan mediante notaciones oficiales y estables de los catálogos de origen.
@@ -1002,7 +1002,7 @@ Este anexo define los vocabularios controlados aplicables a los campos del model
 - Los catálogos internos son responsabilidad de la entidad administradora del modelo.
 
 
-## A3.2 Criterios y vocabularios por campo
+## Criterios y vocabularios por campo
 
 **licencia**
 
@@ -1162,7 +1162,6 @@ Todos los campos textuales multilingües deberán usar código ISO:
 | Institución    | Opcional                      | Solo si aplica a catálogos internacionales     |
 | Derechos/licencia | No                         | Identificada por URI                           |
 
----
 
 ## A3.4 Consideraciones para lenguas indígenas
 
