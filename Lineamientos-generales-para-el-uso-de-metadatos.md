@@ -678,6 +678,96 @@ Información que representa fenómenos geográficos o territoriales mediante geo
 - **Repetibilidad:** No
 - **Ejemplo:** 10 capas; 45 atributos
 
+## A2.2 Instituciones
+
+Instituciones y colectivos responsables de la generación de información científica, técnica o académica. Incluye:
+
+- Universidades y centros de educación superior  
+- Centros de investigación especializados  
+- Organismos públicos y dependencias gubernamentales  
+- Organismos privados y asociaciones civiles  
+- Redes y consorcios científicos
+
+2.2.1 Nombre corto de la entidad productora (O)
+
+- **Campo:** `mxmprd:institucion_id`  
+- **Nombre en el estándar internacional:** `schema:name`  
+- **Referencia URI:** https://schema.org/name  
+- **Descripción:** Nombre común o abreviado de la institución  
+- **Tipo de dato:** Texto  
+- **Repetibilidad:** No  
+- **Ejemplo:** CGeo
+
+2.2.2 País de origen de la entidad productora (O)
+
+- **Campo:** `mxmprd:pais`  
+- **Nombre en el estándar internacional:** `dct:spatial`  
+- **Referencia URI:** http://purl.org/dc/terms/spatial  
+- **Descripción:** País originario de la institución  
+- **Tipo de dato:** Código  
+- **Repetibilidad:** No  
+- **Ejemplo:** MX
+
+2.2.3 Estado de la entidad productora (C)
+
+- **Campo:** `mxmprd:estado`  
+- **Nombre en el estándar internacional:** `dct:spatial`  
+- **Referencia URI:** http://purl.org/dc/terms/spatial  
+- **Descripción:** Entidad federativa / estado o provincia  
+- **Tipo de dato:** Texto  
+- **Repetibilidad:** No  
+- **Ejemplo:** Ciudad de México
+
+2.2.4 Municipio de la entidad productora (C)
+
+- **Campo:** `mxmprd:municipio`  
+- **Nombre en el estándar internacional:** `dct:spatial`  
+- **Referencia URI:** http://purl.org/dc/terms/spatial  
+- **Descripción:** Municipio o equivalente  
+- **Tipo de dato:** Texto  
+- **Repetibilidad:** No  
+- **Ejemplo:** Coyoacán
+
+2.2.5 Localidad de la entidad productora (C)
+
+- **Campo:** `mxmprd:localidad`  
+- **Nombre en el estándar internacional:** `dct:spatial`  
+- **Referencia URI:** http://purl.org/dc/terms/spatial  
+- **Descripción:** Localidad o equivalente  
+- **Tipo de dato:** Texto  
+- **Repetibilidad:** No  
+- **Ejemplo:** Ciudad Universitaria
+
+2.2.6 Colonia de la entidad productora (C)
+
+- **Campo:** `mxmprd:colonia`  
+- **Nombre en el estándar internacional:** `dct:spatial`  
+- **Referencia URI:** http://purl.org/dc/terms/spatial  
+- **Descripción:** Colonia, barrio o comunidad  
+- **Tipo de dato:** Texto  
+- **Repetibilidad:** No  
+- **Ejemplo:** Copilco
+
+2.2.7 Dirección/Domicilio de la entidad productora (C)
+
+- **Campo:** `mxmprd:direccion`  
+- **Nombre en el estándar internacional:** `schema:address`  
+- **Referencia URI:** https://schema.org/address  
+- **Descripción:** Dirección física  
+- **Tipo de dato:** Texto  
+- **Repetibilidad:** No  
+- **Ejemplo:** Av. Universidad 3000
+
+2.2.8 Dependencia superior (Opc)
+
+- **Campo:** `mxmprd:dependencia_superior`  
+- **Nombre en el estándar internacional:** `dct:isPartOf`  
+- **Referencia URI:** http://purl.org/dc/terms/isPartOf  
+- **Descripción:** Entidad madre o red a la que pertenece  
+- **Tipo de dato:** Texto  
+- **Repetibilidad:** No  
+- **Ejemplo:** SECTEI → CentroGeo
+
 
 # Anexo A3. Vocabularios Controlados
 
@@ -822,7 +912,225 @@ Este anexo define los vocabularios controlados aplicables a los campos del model
 - **Ejemplo correcto:** `EPSG:4326`  
 - **Ejemplo incorrecto:** `latlon`
 
----
+## A2.3 Producción Académica
+
+Materiales textuales, gráficos, visuales y sonoros generados en procesos de investigación, docencia o difusión científica. Incluye:
+
+- Publicaciones académicas: artículos, capítulos de libro, libros completos  
+- Trabajos de grado: tesis, tesinas, disertaciones  
+- Reportes y documentos técnicos: informes, manuales, guías, normas, patentes  
+- Material de divulgación: infografías, presentaciones, boletines, pósters  
+- Recursos visuales: fotografías, escaneos, animaciones científicas, simulaciones, videos  
+- Recursos sonoros: grabaciones de campo, entrevistas, podcasts científicos
+
+2.3.1 Entidad responsable editorial (C)
+
+- **Campo:** `mxmpub:editor`  
+- **Nombre en el estándar internacional:** `dc:editor`  
+- **Referencia URI:** http://purl.org/dc/elements/1.1/publisher  
+- **Descripción:** Persona o institución responsable de edición/compilación  
+- **Tipo de dato:** Texto  
+- **Repetibilidad:** Sí  
+- **Ejemplo:** Ana Pérez (Ed.)
+
+2.3.2 Tipo de acceso al recurso (O)
+
+- **Campo:** `mxmpub:disponibilidad_acceso`  
+- **Nombre en el estándar internacional:** `dct:accessRights`  
+- **Referencia URI:** http://purl.org/dc/terms/accessRights  
+- **Descripción:** Condiciones de uso o restricciones  
+- **Tipo de dato:** Texto  
+- **Dominio de valores:** abierto, restringido, embargo, cerrado  
+- **Repetibilidad:** No  
+- **Ejemplo:** abierto
+
+2.3.3 Evento académico (C)
+
+- **Campo:** `mxmpub:evento`  
+- **Nombre en el estándar internacional:** `schema:event`  
+- **Referencia URI:** https://schema.org/Event  
+- **Descripción:** Congreso, seminario o encuentro donde fue presentado  
+- **Tipo de dato:** Texto  
+- **Repetibilidad:** No  
+- **Ejemplo:** Congreso Nacional de Ciencia 2025
+
+2.3.4 Acceso al recurso (O)
+
+- **Campo:** `mxmpub:acceso`  
+- **Nombre en el estándar internacional:** `dct:accessRights`  
+- **Referencia URI:** http://purl.org/dc/terms/accessRights  
+- **Descripción:** Nivel de apertura o restricción  
+- **Tipo de dato:** Texto  
+- **Dominio de valores:** abierto, restringido  
+- **Repetibilidad:** No  
+- **Ejemplo:** abierto
+
+2.3.5 Financiamiento (C)
+
+- **Campo:** `mxmpub:financiamiento`  
+- **Nombre en el estándar internacional:** `dct:isPartOf`  
+- **Referencia URI:** http://purl.org/dc/terms/isPartOf  
+- **Descripción:** Identifica proyecto o apoyo económico  
+- **Tipo de dato:** Texto  
+- **Repetibilidad:** No  
+- **Ejemplo:** CONACYT-2025-0012
+
+2.3.6 Citación recomendada (Opc)
+
+- **Campo:** `mxmpub:cita`  
+- **Nombre en el estándar internacional:** `dc:bibliographicCitation`  
+- **Referencia URI:** http://purl.org/dc/terms/bibliographicCitation  
+- **Descripción:** Referencia estándar sugerida para citar  
+- **Tipo de dato:** Texto  
+- **Repetibilidad:** No  
+- **Ejemplo:** García (2024). Atlas de Cuencas. UNAM.
+
+2.3.7 Fecha de evento académico (C)
+
+- **Campo:** `mxmpub:fecha_evento`  
+- **Nombre en el estándar internacional:** `schema:startDate` / `schema:endDate`  
+- **Referencia URI:** https://schema.org/startDate  
+- **Descripción:** Fecha de inicio/fin del evento donde se presentó el recurso  
+- **Tipo de dato:** Rango de fechas  
+- **Dominio de valores:** ISO 8601 - YYYY-MM-DD/YYYY-MM-DD  
+- **Repetibilidad:** No  
+- **Ejemplo:** 2024-05-10/2024-05-12
+
+## A2.4 Recursos Numéricos y Tabulares
+
+Información estructurada en registros o tablas que permite análisis cuantitativos, estadísticos o comparativos. Ejemplos:
+
+- Bases de datos tabulares: hojas de cálculo, CSV, JSON, bases relacionales  
+- Resultados experimentales: series de datos, encuestas, mediciones  
+- Datos estadísticos agregados: censos, indicadores, encuestas nacionales
+
+2.4.1 Fecha de generación (O)
+
+- **Campo:** `mxmtab:fecha_generacion`  
+- **Nombre en el estándar internacional:** `dct:created`  
+- **Referencia URI:** http://purl.org/dc/terms/created  
+- **Descripción:** Fecha en que se generaron o consolidaron los datos  
+- **Tipo de dato:** Fecha  
+- **Ejemplo:** 2024-08-15
+
+2.4.2 Estructura técnica de los datos (O)
+
+- **Campo:** `mxmtab:estructura_datos`  
+- **Nombre en el estándar internacional:** `dct:description`  
+- **Referencia URI:** http://purl.org/dc/terms/description  
+- **Descripción:** Descripción técnica de los datos (registros, variables, estructura)  
+- **Tipo de dato:** Texto  
+- **Ejemplo:** Tabla con 350 registros y 10 variables; CSV delimitado por coma.
+
+### 2.4.3 Periodo de recolección (C)
+
+- **Campo:** `mxmtab:periodo_recoleccion`  
+- **Nombre en el estándar internacional:** `datacite:date (dateType='Collected')`  
+- **Referencia URI:** https://schema.datacite.org/meta/kernel-4.5/metadata.xsd  
+- **Descripción:** Periodo temporal durante el cual se recolectaron los datos  
+- **Tipo de dato:** Rango de fechas  
+- **Ejemplo:** 2023-01-01/2023-12-31
+
+2.4.4 Fecha de corte de los datos (C)
+
+- **Campo:** `mxmtab:fecha_corte`  
+- **Nombre en el estándar internacional:** `datacite:date (dateType='Valid')`  
+- **Referencia URI:** https://schema.datacite.org/meta/kernel-4.5/metadata.xsd  
+- **Descripción:** Fecha que indica el punto final o estado de validez del conjunto de datos  
+- **Tipo de dato:** Fecha  
+- **Ejemplo:** 2023-12-31
+
+2.4.5 Descripción de los datos (O)
+
+- **Campo:** `mxmtab:descripcion_datos`  
+- **Nombre en el estándar internacional:** `dct:description`  
+- **Referencia URI:** http://purl.org/dc/terms/description  
+- **Descripción:** Descripción del contenido y alcance de los datos  
+- **Tipo de dato:** Texto  
+- **Ejemplo:** Base con proyectos financiados 2015–2023; variables: institución, monto, disciplina
+
+
+## A2.5 Servicios Digitales
+
+Plataformas, aplicaciones y servicios que facilitan la consulta, visualización, descarga o interoperabilidad de datos científicos. Ejemplos:
+
+- Servicios web geoespaciales: WMS, WFS  
+- APIs: REST, GraphQL  
+- Dashboards: visualizadores interactivos  
+- Repositorios digitales: institucionales, temáticos o de código abierto
+
+2.5.1 Tipo de servicio (O)
+
+- **Campo:** `mxmsrv:servicio`  
+- **Nombre en el estándar internacional:** `schema:Service`  
+- **Referencia URI:** http://purl.org/dc/terms/type  
+- **Descripción:** Clasificación del servicio digital o recurso web  
+- **Tipo de dato:** Texto  
+- **Ejemplo:** API, WMS, Dashboard
+
+2.5.2 Versión del servicio (C)
+
+- **Campo:** `mxmsrv:version`  
+- **Nombre en el estándar internacional:** `schema:softwareVersion`  
+- **Referencia URI:** https://schema.org/softwareVersion  
+- **Descripción:** Versión operativa del servicio o API  
+- **Tipo de dato:** Texto  
+- **Ejemplo:** v2.1
+
+2.5.3 URL del servicio (O)
+
+- **Campo:** `mxmsrv:endpoint`  
+- **Nombre en el estándar internacional:** `dcat:endpointURL`  
+- **Referencia URI:** https://www.w3.org/ns/dcat#endpointURL  
+- **Descripción:** Enlace principal del servicio  
+- **Tipo de dato:** URI  
+- **Ejemplo:** https://api.datos.gob.mx/v1
+
+2.5.4 Documentación técnica (C)
+
+- **Campo:** `mxmsrv:documentacion`  
+- **Nombre en el estándar internacional:** `dcat:endpointDescription`  
+- **Referencia URI:** https://www.w3.org/ns/dcat#endpointDescription  
+- **Descripción:** Enlace a la especificación técnica o guía  
+- **Tipo de dato:** URI  
+- **Ejemplo:** https://api.datos.gob.mx/openapi.yaml
+
+2.5.5 Formato de respuesta (O)
+
+- **Campo:** `mxmsrv:formato`  
+- **Nombre en el estándar internacional:** `dct:format`  
+- **Referencia URI:** http://purl.org/dc/terms/format  
+- **Descripción:** Tipo de dato o formato que devuelve el servicio  
+- **Tipo de dato:** Texto  
+- **Ejemplo:** application/json
+
+2.5.6 Frecuencia de actualización (C)
+
+- **Campo:** `mxmsrv:frecuencia`  
+- **Nombre en el estándar internacional:** `dct:accrualPeriodicity`  
+- **Referencia URI:** http://purl.org/dc/terms/accrualPeriodicity  
+- **Descripción:** Periodicidad de actualización del servicio o recurso digital  
+- **Tipo de dato:** Texto  
+- **Ejemplo:** Mensual
+
+2.5.7 Proveedor del servicio (O)
+
+- **Campo:** `mxmsrv:proveedor`  
+- **Nombre en el estándar internacional:** `schema:provider`  
+- **Referencia URI:** https://schema.org/provider  
+- **Descripción:** Institución o entidad que mantiene el servicio  
+- **Tipo de dato:** Texto  
+- **Ejemplo:** CentroGeo
+
+2.5.8 Fecha de puesta en producción (O)
+
+- **Campo:** `mxmsrv:fecha_puesta_produccion`  
+- **Nombre en el estándar internacional:** `dct:available`  
+- **Referencia URI:** http://purl.org/dc/terms/available  
+- **Descripción:** Fecha en que el servicio o recurso digital fue publicado o activado  
+- **Tipo de dato:** Fecha  
+- **Ejemplo:** 2024-10-01
+
 
 ### A3.1 Documentación Multilingüe
 
@@ -832,7 +1140,6 @@ Se recomienda incluir metadatos en:
 - Español (si no es el idioma original)  
 - Inglés (opcional para visibilidad internacional)
 
----
 
 ### A3.2 Codificación del idioma
 
