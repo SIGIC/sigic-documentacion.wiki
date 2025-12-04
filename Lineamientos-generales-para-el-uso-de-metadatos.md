@@ -773,7 +773,7 @@ Instituciones y colectivos responsables de la generación de información cient�
 
 Este anexo define los vocabularios controlados aplicables a los campos del modelo. Su función es asegurar uniformidad terminológica, validación técnica y compatibilidad con estándares internacionales.
 
-## Convenciones aplicables:
+## A3.1 Convenciones aplicables:
 
 - Los campos con vocabulario controlado deben emplear exclusivamente los términos definidos o referidos en este anexo.
 - Los valores se expresan mediante notaciones oficiales y estables de los catálogos de origen.
@@ -783,7 +783,7 @@ Este anexo define los vocabularios controlados aplicables a los campos del model
 - Los catálogos internos son responsabilidad de la entidad administradora del modelo.
 
 
-## Criterios y vocabularios por campo
+## A3.2 Criterios y vocabularios por campo
 
 **licencia**
 
