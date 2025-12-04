@@ -713,11 +713,10 @@ Este anexo define los vocabularios controlados aplicables a los campos del model
 - Los valores deberán cumplir las reglas de formato establecidas por su vocabulario.
 - Los catálogos internos son responsabilidad de la entidad administradora del modelo.
 
----
 
 ## Criterios y vocabularios por campo
 
-### **licencia**
+**licencia**
 
 - **Definición:** Tipo de licencia o condiciones de uso del recurso.  
 - **Vocabulario:** SPDX / CC  
@@ -726,9 +725,9 @@ Este anexo define los vocabularios controlados aplicables a los campos del model
 - **Ejemplo correcto:** `CC-BY-4.0`  
 - **Ejemplo incorrecto:** `CreativeCommonsFree`
 
----
 
-### **fecha**
+
+**fecha**
 
 - **Definición:** Fecha de referencia del recurso o del evento asociado.  
 - **Formato válido:**  
@@ -740,9 +739,8 @@ Este anexo define los vocabularios controlados aplicables a los campos del model
   - `2024-01-01/2024-12-31`  
 - **Ejemplo incorrecto:** `noviembre 11, 2025`
 
----
 
-### **idioma**
+**idioma**
 
 - **Definición:** Idioma principal en que está expresado el recurso.  
 - **Vocabulario:** ISO 639-1  
@@ -750,9 +748,7 @@ Este anexo define los vocabularios controlados aplicables a los campos del model
 - **Ejemplo correcto:** `es`  
 - **Ejemplo incorrecto:** `Español`
 
----
-
-### **perfil temático**
+**perfil temático**
 
 - **Definición:** Clasificación temática a la que pertenece el recurso.  
 - **Vocabulario:** Catálogo controlado  
@@ -760,9 +756,9 @@ Este anexo define los vocabularios controlados aplicables a los campos del model
 - **Ejemplo correcto:** `medio_ambiente`  
 - **Ejemplo incorrecto:** `tema_medioambiente`
 
----
 
-### **cobertura espacial**
+
+**cobertura espacial**
 
 - **Definición:** Área geográfica cubierta por el recurso.  
 - **Vocabulario:** ISO 3166 / UN M49 / BBOX  
@@ -770,9 +766,8 @@ Este anexo define los vocabularios controlados aplicables a los campos del model
 - **Ejemplo correcto:** `MX`  
 - **Ejemplo incorrecto:** `México`
 
----
 
-### **pais**
+**pais**
 
 - **Definición:** Código del país de la institución responsable.  
 - **Vocabulario:** ISO 3166-1 alfa-2  
@@ -780,27 +775,25 @@ Este anexo define los vocabularios controlados aplicables a los campos del model
 - **Ejemplo correcto:** `MX`  
 - **Ejemplo incorrecto:** `Mexico`
 
----
 
-### **disponibilidad_acceso**
+**disponibilidad_acceso**
 
 - **Definición:** Condiciones de acceso al recurso.  
 - **Vocabulario:** abierto, restringido, embargo, cerrado  
 - **Ejemplo correcto:** `abierto`  
 - **Ejemplo incorrecto:** `público`
 
----
 
-### **acceso**
+**acceso**
 
 - **Definición:** Nivel de apertura o restricción del recurso.  
 - **Vocabulario:** abierto, restringido  
 - **Ejemplo correcto:** `restringido`  
 - **Ejemplo incorrecto:** `cerrado`
 
----
 
-### **frecuencia_mantenimiento**
+
+**frecuencia_mantenimiento**
 
 - **Definición:** Periodicidad con la que se actualizan los datos.  
 - **Vocabulario:** DCMI Periodicity  
@@ -808,9 +801,8 @@ Este anexo define los vocabularios controlados aplicables a los campos del model
 - **Ejemplo correcto:** `anual`  
 - **Ejemplo incorrecto:** `cada año`
 
----
 
-### **estructura de datos**
+**estructura de datos**
 
 - **Definición:** Tipo de representación espacial.  
 - **Vocabulario:** ISO 19115  
@@ -818,27 +810,24 @@ Este anexo define los vocabularios controlados aplicables a los campos del model
 - **Ejemplo correcto:** `vectorial`  
 - **Ejemplo incorrecto:** `GeoJSON`
 
----
 
-### **tipo_geometria**
+**tipo_geometria**
 
 - **Definición:** Tipo de geometría utilizada en el recurso.  
 - **Valores válidos:** punto, línea o polígono  
 - **Ejemplo correcto:** `polígono`  
 - **Ejemplo incorrecto:** `área`
 
----
 
-### **formato**
+**formato**
 
 - **Definición:** Formato en que está disponible el recurso.  
 - **Valores válidos:** GeoJSON, GPKG, CSV, XLSX, SHP, TIFF  
 - **Ejemplo correcto:** `GeoJSON`  
 - **Ejemplo incorrecto:** `geojsonfile`
 
----
 
-### **coordenadas máximas y mínimas**
+**coordenadas máximas y mínimas**
 
 - **Definición:** Extensión geográfica en orden: minlon, minlat, maxlon, maxlat.  
 - **Formato válido:**  
@@ -846,9 +835,8 @@ Este anexo define los vocabularios controlados aplicables a los campos del model
   - JSON: `{"bbox":[-99.1,19.4,-98.9,19.6]}`  
 - **Ejemplo incorrecto:** `19.4, -99.1, 19.6, -98.9`
 
----
 
-### **srid**
+**srid**
 
 - **Definición:** Sistema de referencia espacial usado en el recurso.  
 - **Vocabulario:** Código EPSG  
@@ -857,7 +845,7 @@ Este anexo define los vocabularios controlados aplicables a los campos del model
 
 ---
 
-## A3.1 Documentación Multilingüe
+### A3.1 Documentación Multilingüe
 
 Se recomienda incluir metadatos en:
 
@@ -867,7 +855,7 @@ Se recomienda incluir metadatos en:
 
 ---
 
-## A3.2 Codificación del idioma
+### A3.2 Codificación del idioma
 
 Todos los campos textuales multilingües deberán usar código ISO:
 
@@ -878,7 +866,7 @@ Todos los campos textuales multilingües deberán usar código ISO:
 
 ---
 
-## A3.3 Campos recomendados para multilingüismo
+### A3.3 Campos recomendados para multilingüismo
 
 | Campo          | ¿Requiere versión multilingüe? | Comentario técnico                             |
 |----------------|-------------------------------|-------------------------------------------------|
@@ -891,7 +879,7 @@ Todos los campos textuales multilingües deberán usar código ISO:
 
 ---
 
-## A3.4 Consideraciones para lenguas indígenas
+### A3.4 Consideraciones para lenguas indígenas
 
 - Usar el código ISO 639-3 correspondiente  
 - Registrar adicionalmente:
