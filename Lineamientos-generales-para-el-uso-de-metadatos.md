@@ -501,7 +501,7 @@ Se excluyen de esta tabla, con fines de ejemplificación, los campos **Fecha de 
 
 ---
 
-## 1.13 Número de versión del recurso (Opc)
+1.13 Número de versión del recurso (Opc)
 
 - **Campo:** `mxm:version`  
 - **Nombre en el estándar internacional:** `dct:hasVersion`  
@@ -512,7 +512,7 @@ Se excluyen de esta tabla, con fines de ejemplificación, los campos **Fecha de 
 - **Repetibilidad:** No  
 - **Ejemplo:** v1.2
 
----
+
 
 ## 1.14 Cobertura temporal del recurso (Opc)
 
@@ -579,7 +579,7 @@ Información que representa fenómenos geográficos o territoriales mediante geo
 - Raster: imágenes satelitales, ortofotos, entre otros
 - Cartografía procesada: mapas temáticos, capas digitales, entre otros
 
-### 2.1.1 Tema principal (O)
+2.1.1 Tema principal (O)
 - **Campo:** `mxmgeo:tema`
 - **Nombre en el estándar internacional:** `dcs:subject`
 - **Referencia URI:** http://purl.org/dc/elements/1.1/subject
@@ -589,7 +589,7 @@ Información que representa fenómenos geográficos o territoriales mediante geo
 - **Repetibilidad:** Sí
 - **Ejemplo:** hidrografía; cuencas
 
-### 2.1.2 Grupo de datos (C)
+2.1.2 Grupo de datos (C)
 - **Campo:** `mxmgeo:grupo_datos`
 - **Nombre en el estándar internacional:** `dct:isPartOf`
 - **Referencia URI:** http://purl.org/dc/terms/isPartOf
@@ -599,7 +599,7 @@ Información que representa fenómenos geográficos o territoriales mediante geo
 - **Repetibilidad:** No
 - **Ejemplo:** Atlas Hidrológico Nacional
 
-### 2.1.3 Frecuencia de mantenimiento (C)
+2.1.3 Frecuencia de mantenimiento (C)
 - **Campo:** `mxmgeo:frecuencia_mantenimiento`
 - **Nombre en el estándar internacional:** `dct:accrualPeriodicity`
 - **Referencia URI:** http://purl.org/dc/terms/accrualPeriodicity
@@ -609,7 +609,7 @@ Información que representa fenómenos geográficos o territoriales mediante geo
 - **Repetibilidad:** No
 - **Ejemplo:** anual
 
-### 2.1.4 Estructura de datos (C)
+2.1.4 Estructura de datos (C)
 - **Campo:** `mxmgeo:tipo_dato_espacial`
 - **Nombre en el estándar internacional:** `gmd:MD_SpatialRepresentationTypeCode`
 - **Referencia URI:** Schema Documentation for gmd
@@ -619,7 +619,7 @@ Información que representa fenómenos geográficos o territoriales mediante geo
 - **Repetibilidad:** No
 - **Ejemplo:** vectorial
 
-### 2.1.5 Tipo de geometría (C)
+2.1.5 Tipo de geometría (C)
 - **Campo:** `mxmgeo:tipo_geometria`
 - **Nombre en el estándar internacional:** `gmd:MD_GeometricObjectTypeCode`
 - **Referencia URI:** Schema Documentation for gmd
@@ -629,7 +629,7 @@ Información que representa fenómenos geográficos o territoriales mediante geo
 - **Repetibilidad:** Sí
 - **Ejemplo:** Polígono
 
-### 2.1.6 Tamaño del archivo (C)
+2.1.6 Tamaño del archivo (C)
 - **Campo:** `mxmgeo:tamano_archivo`
 - **Nombre en el estándar internacional:** `dcat:byteSize`
 - **Referencia URI:** Vocabulario del catálogo de datos (DCAT) - Versión 3
@@ -639,7 +639,7 @@ Información que representa fenómenos geográficos o territoriales mediante geo
 - **Repetibilidad:** No
 - **Ejemplo:** 45.2 MB
 
-### 2.1.7 Formato (C)
+2.1.7 Formato (C)
 - **Campo:** `mxmgeo:formato`
 - **Nombre en el estándar internacional:** `md:MD_Format`
 - **Referencia URI:** Schema Documentation for gmd
@@ -649,7 +649,7 @@ Información que representa fenómenos geográficos o territoriales mediante geo
 - **Repetibilidad:** Sí
 - **Ejemplo:** GeoJSON, GPKG
 
-### 2.1.8 Fecha de referencia (O)
+2.1.8 Fecha de referencia (O)
 - **Campo:** `mxmgeo:fecha_referencia`
 - **Nombre en el estándar internacional:** `gmd:EX_TemporalExtent`
 - **Referencia URI:** Schema Documentation for gmd
@@ -659,7 +659,7 @@ Información que representa fenómenos geográficos o territoriales mediante geo
 - **Repetibilidad:** No
 - **Ejemplo:** 2024-01-01/2024-12-31
 
-### 2.1.9 Coordenadas máximas y mínimas (O)
+2.1.9 Coordenadas máximas y mínimas (O)
 - **Campo:** `mxmgeo:coord_min_max`
 - **Nombre en el estándar internacional:** `gmd:EX_GeographicBoundingBox`
 - **Referencia URI:** Schema Documentation for gmd
@@ -669,7 +669,7 @@ Información que representa fenómenos geográficos o territoriales mediante geo
 - **Repetibilidad:** No
 - **Ejemplo:** -99.1, 19.4, -98.9, 19.6
 
-### 2.1.10 Sistema de referencia (C)
+2.1.10 Sistema de referencia (C)
 - **Campo:** `mxmgeo:srid`
 - **Nombre en el estándar internacional:** `gmd:referenceSystemInfo`
 - **Referencia URI:** NIEM 2.1 gmd:MD_ReferenceSystem
@@ -679,7 +679,7 @@ Información que representa fenómenos geográficos o territoriales mediante geo
 - **Repetibilidad:** No
 - **Ejemplo:** EPSG:4326
 
-### 2.1.11 Linaje (O)
+2.1.11 Linaje (O)
 - **Campo:** `mxmgeo:linaje`
 - **Nombre en el estándar internacional:** `gmd:LI_Lineage`
 - **Referencia URI:** Schema Documentation for gmd
@@ -689,7 +689,7 @@ Información que representa fenómenos geográficos o territoriales mediante geo
 - **Repetibilidad:** No
 - **Ejemplo:** Integración a partir de ortofotos 2024 e INEGI
 
-### 2.1.12 Detalle de entidades y atributos (C)
+2.1.12 Detalle de entidades y atributos (C)
 - **Campo:** `mxmgeo:detalle_atributos`
 - **Nombre en el estándar internacional:** `gmd:contentInfo`
 - **Referencia URI:** NIEM 3.1 gmd:contentInfo
