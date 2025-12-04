@@ -769,149 +769,6 @@ Instituciones y colectivos responsables de la generación de información cient�
 - **Ejemplo:** SECTEI → CentroGeo
 
 
-# Anexo A3. Vocabularios Controlados
-
-Este anexo define los vocabularios controlados aplicables a los campos del modelo. Su función es asegurar uniformidad terminológica, validación técnica y compatibilidad con estándares internacionales.
-
-## A3.1 Convenciones aplicables:
-
-- Los campos con vocabulario controlado deben emplear exclusivamente los términos definidos o referidos en este anexo.
-- Los valores se expresan mediante notaciones oficiales y estables de los catálogos de origen.
-- Cada notación debe acompañarse de una etiqueta en español para efectos de visualización.
-- Las etiquetas visibles al usuario estarán en español; únicamente en exportaciones para interoperabilidad podrá añadirse una etiqueta complementaria en inglés.
-- Los valores deberán cumplir las reglas de formato establecidas por su vocabulario.
-- Los catálogos internos son responsabilidad de la entidad administradora del modelo.
-
-
-## A3.2 Criterios y vocabularios por campo
-
-**licencia**
-
-- **Definición:** Tipo de licencia o condiciones de uso del recurso.  
-- **Vocabulario:** SPDX / CC  
-- **Tipo de dato:** Código  
-- **Formato:** Código SPDX o URL oficial de licencia  
-- **Ejemplo correcto:** `CC-BY-4.0`  
-- **Ejemplo incorrecto:** `CreativeCommonsFree`
-
-
-
-**fecha**
-
-- **Definición:** Fecha de referencia del recurso o del evento asociado.  
-- **Formato válido:**  
-  - Fecha: `YYYY-MM-DD`  
-  - Fecha-hora: `YYYY-MM-DDThh:mm:ss±hh:mm`  
-  - Intervalo: `YYYY-MM-DD/YYYY-MM-DD`  
-- **Ejemplos válidos:**  
-  - `2025-11-11`  
-  - `2024-01-01/2024-12-31`  
-- **Ejemplo incorrecto:** `noviembre 11, 2025`
-
-
-**idioma**
-
-- **Definición:** Idioma principal en que está expresado el recurso.  
-- **Vocabulario:** ISO 639-1  
-- **Tipo de dato:** Código (2 letras)  
-- **Ejemplo correcto:** `es`  
-- **Ejemplo incorrecto:** `Español`
-
-**perfil temático**
-
-- **Definición:** Clasificación temática a la que pertenece el recurso.  
-- **Vocabulario:** Catálogo controlado  
-- **Tipo de dato:** Texto  
-- **Ejemplo correcto:** `medio_ambiente`  
-- **Ejemplo incorrecto:** `tema_medioambiente`
-
-
-
-**cobertura espacial**
-
-- **Definición:** Área geográfica cubierta por el recurso.  
-- **Vocabulario:** ISO 3166 / UN M49 / BBOX  
-- **Tipo de dato:** Código o coordenadas  
-- **Ejemplo correcto:** `MX`  
-- **Ejemplo incorrecto:** `México`
-
-
-**pais**
-
-- **Definición:** Código del país de la institución responsable.  
-- **Vocabulario:** ISO 3166-1 alfa-2  
-- **Tipo de dato:** Código  
-- **Ejemplo correcto:** `MX`  
-- **Ejemplo incorrecto:** `Mexico`
-
-
-**disponibilidad_acceso**
-
-- **Definición:** Condiciones de acceso al recurso.  
-- **Vocabulario:** abierto, restringido, embargo, cerrado  
-- **Ejemplo correcto:** `abierto`  
-- **Ejemplo incorrecto:** `público`
-
-
-**acceso**
-
-- **Definición:** Nivel de apertura o restricción del recurso.  
-- **Vocabulario:** abierto, restringido  
-- **Ejemplo correcto:** `restringido`  
-- **Ejemplo incorrecto:** `cerrado`
-
-
-
-**frecuencia_mantenimiento**
-
-- **Definición:** Periodicidad con la que se actualizan los datos.  
-- **Vocabulario:** DCMI Periodicity  
-- **Valores:** diaria, mensual, anual  
-- **Ejemplo correcto:** `anual`  
-- **Ejemplo incorrecto:** `cada año`
-
-
-**estructura de datos**
-
-- **Definición:** Tipo de representación espacial.  
-- **Vocabulario:** ISO 19115  
-- **Valores:** vectorial, cuadriculada/raster, tabla de texto, TIN, modelo estereoscópico, video  
-- **Ejemplo correcto:** `vectorial`  
-- **Ejemplo incorrecto:** `GeoJSON`
-
-
-**tipo_geometria**
-
-- **Definición:** Tipo de geometría utilizada en el recurso.  
-- **Valores válidos:** punto, línea o polígono  
-- **Ejemplo correcto:** `polígono`  
-- **Ejemplo incorrecto:** `área`
-
-
-**formato**
-
-- **Definición:** Formato en que está disponible el recurso.  
-- **Valores válidos:** GeoJSON, GPKG, CSV, XLSX, SHP, TIFF  
-- **Ejemplo correcto:** `GeoJSON`  
-- **Ejemplo incorrecto:** `geojsonfile`
-
-
-**coordenadas máximas y mínimas**
-
-- **Definición:** Extensión geográfica en orden: minlon, minlat, maxlon, maxlat.  
-- **Formato válido:**  
-  - Texto: `-99.1, 19.4, -98.9, 19.6`  
-  - JSON: `{"bbox":[-99.1,19.4,-98.9,19.6]}`  
-- **Ejemplo incorrecto:** `19.4, -99.1, 19.6, -98.9`
-
-
-**srid**
-
-- **Definición:** Sistema de referencia espacial usado en el recurso.  
-- **Vocabulario:** Código EPSG  
-- **Ejemplo correcto:** `EPSG:4326`  
-- **Ejemplo incorrecto:** `latlon`
-
 ## A2.3 Producción Académica
 
 Materiales textuales, gráficos, visuales y sonoros generados en procesos de investigación, docencia o difusión científica. Incluye:
@@ -1130,6 +987,149 @@ Plataformas, aplicaciones y servicios que facilitan la consulta, visualización,
 - **Descripción:** Fecha en que el servicio o recurso digital fue publicado o activado  
 - **Tipo de dato:** Fecha  
 - **Ejemplo:** 2024-10-01
+
+# Anexo A3. Vocabularios Controlados
+
+Este anexo define los vocabularios controlados aplicables a los campos del modelo. Su función es asegurar uniformidad terminológica, validación técnica y compatibilidad con estándares internacionales.
+
+## A3.1 Convenciones aplicables:
+
+- Los campos con vocabulario controlado deben emplear exclusivamente los términos definidos o referidos en este anexo.
+- Los valores se expresan mediante notaciones oficiales y estables de los catálogos de origen.
+- Cada notación debe acompañarse de una etiqueta en español para efectos de visualización.
+- Las etiquetas visibles al usuario estarán en español; únicamente en exportaciones para interoperabilidad podrá añadirse una etiqueta complementaria en inglés.
+- Los valores deberán cumplir las reglas de formato establecidas por su vocabulario.
+- Los catálogos internos son responsabilidad de la entidad administradora del modelo.
+
+
+## A3.2 Criterios y vocabularios por campo
+
+**licencia**
+
+- **Definición:** Tipo de licencia o condiciones de uso del recurso.  
+- **Vocabulario:** SPDX / CC  
+- **Tipo de dato:** Código  
+- **Formato:** Código SPDX o URL oficial de licencia  
+- **Ejemplo correcto:** `CC-BY-4.0`  
+- **Ejemplo incorrecto:** `CreativeCommonsFree`
+
+
+
+**fecha**
+
+- **Definición:** Fecha de referencia del recurso o del evento asociado.  
+- **Formato válido:**  
+  - Fecha: `YYYY-MM-DD`  
+  - Fecha-hora: `YYYY-MM-DDThh:mm:ss±hh:mm`  
+  - Intervalo: `YYYY-MM-DD/YYYY-MM-DD`  
+- **Ejemplos válidos:**  
+  - `2025-11-11`  
+  - `2024-01-01/2024-12-31`  
+- **Ejemplo incorrecto:** `noviembre 11, 2025`
+
+
+**idioma**
+
+- **Definición:** Idioma principal en que está expresado el recurso.  
+- **Vocabulario:** ISO 639-1  
+- **Tipo de dato:** Código (2 letras)  
+- **Ejemplo correcto:** `es`  
+- **Ejemplo incorrecto:** `Español`
+
+**perfil temático**
+
+- **Definición:** Clasificación temática a la que pertenece el recurso.  
+- **Vocabulario:** Catálogo controlado  
+- **Tipo de dato:** Texto  
+- **Ejemplo correcto:** `medio_ambiente`  
+- **Ejemplo incorrecto:** `tema_medioambiente`
+
+
+
+**cobertura espacial**
+
+- **Definición:** Área geográfica cubierta por el recurso.  
+- **Vocabulario:** ISO 3166 / UN M49 / BBOX  
+- **Tipo de dato:** Código o coordenadas  
+- **Ejemplo correcto:** `MX`  
+- **Ejemplo incorrecto:** `México`
+
+
+**pais**
+
+- **Definición:** Código del país de la institución responsable.  
+- **Vocabulario:** ISO 3166-1 alfa-2  
+- **Tipo de dato:** Código  
+- **Ejemplo correcto:** `MX`  
+- **Ejemplo incorrecto:** `Mexico`
+
+
+**disponibilidad_acceso**
+
+- **Definición:** Condiciones de acceso al recurso.  
+- **Vocabulario:** abierto, restringido, embargo, cerrado  
+- **Ejemplo correcto:** `abierto`  
+- **Ejemplo incorrecto:** `público`
+
+
+**acceso**
+
+- **Definición:** Nivel de apertura o restricción del recurso.  
+- **Vocabulario:** abierto, restringido  
+- **Ejemplo correcto:** `restringido`  
+- **Ejemplo incorrecto:** `cerrado`
+
+
+
+**frecuencia_mantenimiento**
+
+- **Definición:** Periodicidad con la que se actualizan los datos.  
+- **Vocabulario:** DCMI Periodicity  
+- **Valores:** diaria, mensual, anual  
+- **Ejemplo correcto:** `anual`  
+- **Ejemplo incorrecto:** `cada año`
+
+
+**estructura de datos**
+
+- **Definición:** Tipo de representación espacial.  
+- **Vocabulario:** ISO 19115  
+- **Valores:** vectorial, cuadriculada/raster, tabla de texto, TIN, modelo estereoscópico, video  
+- **Ejemplo correcto:** `vectorial`  
+- **Ejemplo incorrecto:** `GeoJSON`
+
+
+**tipo_geometria**
+
+- **Definición:** Tipo de geometría utilizada en el recurso.  
+- **Valores válidos:** punto, línea o polígono  
+- **Ejemplo correcto:** `polígono`  
+- **Ejemplo incorrecto:** `área`
+
+
+**formato**
+
+- **Definición:** Formato en que está disponible el recurso.  
+- **Valores válidos:** GeoJSON, GPKG, CSV, XLSX, SHP, TIFF  
+- **Ejemplo correcto:** `GeoJSON`  
+- **Ejemplo incorrecto:** `geojsonfile`
+
+
+**coordenadas máximas y mínimas**
+
+- **Definición:** Extensión geográfica en orden: minlon, minlat, maxlon, maxlat.  
+- **Formato válido:**  
+  - Texto: `-99.1, 19.4, -98.9, 19.6`  
+  - JSON: `{"bbox":[-99.1,19.4,-98.9,19.6]}`  
+- **Ejemplo incorrecto:** `19.4, -99.1, 19.6, -98.9`
+
+
+**srid**
+
+- **Definición:** Sistema de referencia espacial usado en el recurso.  
+- **Vocabulario:** Código EPSG  
+- **Ejemplo correcto:** `EPSG:4326`  
+- **Ejemplo incorrecto:** `latlon`
 
 
 ### A3.1 Documentación Multilingüe
