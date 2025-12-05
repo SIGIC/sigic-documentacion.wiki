@@ -95,7 +95,7 @@ Este documento reconoce que los metadatos no son elementos estáticos, sino comp
 
 El ciclo de vida de los metadatos contempla las siguientes etapas normativas:
 
-- **Generación:** Deberá cumplir con la estructura mínima obligatoria definida [ver Anexo A1. Núcleo Mínimo](#anexo-a1-nucleo-minimo)
+- **Generación:** Deberá cumplir con la estructura mínima obligatoria definida [ver Anexo A1. Núcleo Mínimo](#anexo-a1-.-nucleo-minimo)
  y utilizar identificadores persistentes cuando aplique.  
 - **Validación:** Deberá verificar que los elementos de metadatos cumplen con las reglas de codificación, dominios de valor, estructuras de formato y correspondencia con los estándares internacionales mencionados (ver Sección 6).  
 - **Publicación:** Deberá preservar la integridad del registro y permitir su consulta por terceros.  
