@@ -4,18 +4,18 @@
 ## Requerimientos para correr esta aplicación
 
 ### Tecnologías requeridas:
-- node.js versión 22 o superior  
-- npm versión 10 o superior  
+-[node.js](https://nodejs.org/es) versión 22 o superior  
+-[npm](https://www.npmjs.com/) versión 10 o superior  
 
 ## Principales dependencias
 
-El front-end de este proyecto está hecho con Nuxt y como sistema de diseño usa el SISDAI.
+El front-end de este proyecto está hecho con [Nuxt](https://nuxt.com/docs/4.x/getting-started/introduction) y como sistema de diseño usa el [SISDAI](https://sisdai.conahcyt.mx/).
 
 Para consultar más información de SISDAI y su estado actual se recomienda revisar los repositorios:
-- sisdai-mapas  
-- sisdai-componentes  
-- sisdai-css  
-- sisdai-graficas  
+- [sisdai-mapas](https://github.com/[CentroGeo/sisdai-mapas](https://github.com/CentroGeo/sisdai-mapas))
+- [sisdai-componentes](https://github.com/[CentroGeo/sisdai-componentes](https://github.com/CentroGeo/sisdai-componentes)) 
+- [sisdai-css](https://github.com/[CentroGeo/sisdai-css](https://github.com/CentroGeo/sisdai-css))
+- [sisdai-graficas](https://github.com/[CentroGeo/sisdai-graficas](https://github.com/CentroGeo/sisdai-graficas)) 
 
 ## Configuración
 
@@ -190,13 +190,13 @@ NUXT_PUBLIC_ENABLE_LEVANTAMIENTO = true
 
 ## Cómo contribuir al SIGIC
 
-El flujo de desarrollo colaborativo de este proyecto está basado en **gitflow** con algunas adaptaciones. El nombrado de ramas es importante, pues funciona para determinar que tipo de incremento se debe hacer en cada contribución, y usamos los prefijos:
+El flujo de desarrollo colaborativo de este proyecto está basado en **[gitflow](https://nvie.com/posts/a-successful-git-branching-model/)** con algunas adaptaciones. El nombrado de ramas es importante, pues funciona para determinar que tipo de incremento se debe hacer en cada contribución, y usamos los prefijos:
 
 * **feature/**: Cuando se implementa una nueva característica del sistema al desarrollo de la rama **develop**.
 * **fix/**: Cuando se  resuelve  algún **bug** del sistema en la rama **develop**.
 * **hotfix/**: Si  se resuelve algún **bug** del sistema a partir de la rama **main**.
 
-La convensión de versionamiento que se  usó es el **semántico 2.0.0.**, y los incrementos de versión se llevan a cabo por parte de la persona revisora con **npm-version**.
+La convensión de versionamiento que se  usó es el **[semántico 2.0.0.](https://semver.org/lang/es/)**, y los incrementos de versión se llevan a cabo por parte de la persona revisora con **[npm-version](https://[docs.npmjs.com/cli/v8/commands/npm-version](https://docs.npmjs.com/cli/v8/commands/npm-version))**.
 
 En el archivo **CHANGELOG.md** la persona que hace la contribución debe documentar cuales son los cambios que está llevando a cabo en un lenguaje accesible, en español y escrito por sí mismx (no con IA) para que todo el equipo tenga claro los cambios. Si hay alguna actualización de alguna versión de dependencia debe mencionarse también, y esta descripción puede usarse para el **Pull request**.
 
