@@ -1,7 +1,3 @@
-# Guía de Preparación del Sistema Base para Servicios Docker en Ubuntu Server 24.04  
-**Convenio de Asignación de Recursos: C-107/2025**
-
----
 
 ## Introducción
 
