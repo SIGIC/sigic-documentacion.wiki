@@ -33,6 +33,8 @@ Dentro del presente compendio documental encontrarás:
 - 📄 [Seguridad de la información](https://github.com/SIGIC/sigic-documentacion/wiki/Seguridad-de-la-informaci%C3%B3n)
 - 📄 [Entorno](https://github.com/SIGIC/sigic-documentacion/wiki/Entorno)
 - 📄 [Manual de instalación Front-end SIGIC](https://github.com/SIGIC/sigic-documentacion/wiki/Manual-de-instalaci%C3%B3n-Front%E2%80%90end-SIGIC)
+- 📄 [Guía de Preparación del Sistema Base para Servicios Docker en Ubuntu Server 24.04]()
+
 
 
 ---
