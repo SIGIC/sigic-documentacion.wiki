@@ -24,7 +24,7 @@ Establecer un conjunto de lineamientos que unifiquen criterios en la escritura y
 
 ---
 
-## 🛠️ Base Técnica del Estándar
+## 🛠️ Base Técnica 
 
 Dentro del presente compendio documental encontrarás:
 
