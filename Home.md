@@ -32,6 +32,8 @@ Dentro del presente compendio documental encontrarás:
 - 📄 [Guía de criterios de seguridad](https://github.com/SIGIC/sigic-documentacion/wiki/Gu%C3%ADa-de-criterios-de-seguridad)
 - 📄 [Seguridad de la información](https://github.com/SIGIC/sigic-documentacion/wiki/Seguridad-de-la-informaci%C3%B3n)
 - 📄 [Entorno](https://github.com/SIGIC/sigic-documentacion/wiki/Entorno)
+- 📄 [Manual de instalación Front-end SIGIC](https://github.com/SIGIC/sigic-documentacion/wiki/Manual-de-instalaci%C3%B3n-Front%E2%80%90end-SIGIC)
+
 
 ---
 
