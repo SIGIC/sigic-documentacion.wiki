@@ -12,7 +12,7 @@
 El front-end de este proyecto está hecho con [Nuxt](https://nuxt.com/docs/4.x/getting-started/introduction) y como sistema de diseño usa el [SISDAI](https://sisdai.conahcyt.mx/).
 
 Para consultar más información de SISDAI y su estado actual se recomienda revisar los repositorios:
-- [sisdai-mapas](https://github.com/[https://github.com/[CentroGeo/sisdai-mapas](https://github.com/CentroGeo/sisdai-mapas))
+- [sisdai-mapas](https://github.com/[CentroGeo/sisdai-mapas](https://github.com/CentroGeo/sisdai-mapas))
 - [sisdai-componentes](https://github.com/[CentroGeo/sisdai-componentes](https://github.com/CentroGeo/sisdai-componentes)) 
 - [sisdai-css](https://github.com/[CentroGeo/sisdai-css](https://github.com/CentroGeo/sisdai-css))
 - [sisdai-graficas](https://github.com/[CentroGeo/sisdai-graficas](https://github.com/CentroGeo/sisdai-graficas)) 
