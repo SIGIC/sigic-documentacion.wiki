@@ -14,7 +14,7 @@ El objetivo es contar con una base robusta, segura y lista para levantar contene
 
 ---
 
-# 1. Actualización del sistema
+## 1. Actualización del sistema
 
 **Descripción:**  
 Se actualizarán los paquetes existentes para asegurar que el sistema esté al día con los parches de seguridad y mejoras disponibles.
@@ -28,9 +28,9 @@ sudo apt install -y apt-transport-https ca-certificates curl gnupg lsb-release s
 
 ---
 
-# 2. Hardening básico del sistema
+## 2. Hardening básico del sistema
 
-## 2.1 Crear un nuevo usuario sin privilegios de root (opcional para dev)
+### 2.1 Crear un nuevo usuario sin privilegios de root (opcional para dev)
 
 **Descripción:**  
 Por razones de seguridad, se recomienda no trabajar directamente con el usuario `root`.
@@ -50,7 +50,7 @@ sudo usermod -aG sudo deployer
 
 ---
 
-# 3. Crear y configurar un archivo de swap de 4 GB
+## 3. Crear y configurar un archivo de swap de 4 GB
 
 **Descripción:**  
 Un archivo de swap permite mejorar el rendimiento en sistemas con poca RAM al ofrecer espacio temporal de intercambio.
@@ -74,12 +74,12 @@ mount -a
 
 ---
 
-# 4. Instalar Docker (incluye Docker Compose)
+## 4. Instalar Docker (incluye Docker Compose)
 
 **Descripción:**  
 Se instalará Docker y su CLI moderno que ya incluye Docker Compose como plugin.
 
-## 4.1 Agregar repositorio oficial de Docker
+### 4.1 Agregar repositorio oficial de Docker
 
 ```bash
 curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo gpg --dearmor -o /usr/share/keyrings/docker-archive-keyring.gpg
@@ -89,13 +89,13 @@ echo "deb [arch=$(dpkg --print-architecture) signed-by=/usr/share/keyrings/docke
 sudo apt update
 ```
 
-## 4.2 Instalar Docker y sus componentes
+### 4.2 Instalar Docker y sus componentes
 
 ```bash
 sudo apt install -y docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin
 ```
 
-## 4.3 Comprobar instalación de Docker Compose
+### 4.3 Comprobar instalación de Docker Compose
 
 ```bash
 docker compose version
@@ -103,7 +103,7 @@ docker compose version
 
 ---
 
-# 5. Verificación final
+## 5. Verificación final
 
 **Descripción:**  
 Se comprobará que Docker está funcionando correctamente.
